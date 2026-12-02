@@ -1,0 +1,37 @@
+{
+  "public_base": "https://abubakar1025.github.io/pin-assets",
+  "brand": "Daily Health Guide",
+  "author": "by Abu Bakar",
+  "timezone": "Asia/Karachi",
+  "slots_pkt": ["05:30", "06:15", "07:00", "07:45", "08:30", "20:30", "01:30", "03:30", "04:30", "09:15"],
+  "slot_note": "05:30-09:15 PKT = 7:30pm-11:15pm US Eastern (prime evening). 20:30/01:30/03:30/04:30 PKT = US morning/afternoon/evening fillers for >5 pins/day.",
+  "buffer": {
+    "organizationId": "6afb19b42078ad631415970a",
+    "channelId": "6b10a2c68541f09ecb24d62f"
+  },
+  "ebooks": {
+    "stiffnomore": {
+      "title": "Stiff No More",
+      "free_url": "https://abubakar1025499.gumroad.com/l/stiffnomore-free",
+      "gift_url": "https://abubakar1025499.gumroad.com/l/stiffnomore/GIFT",
+      "paid_url": "https://abubakar1025499.gumroad.com/l/stiffnomore",
+      "cover": "assets/cover-stiffnomore.jpg",
+      "status": "live"
+    },
+    "profile": {
+      "title": "Free health guides",
+      "free_url": "https://abubakar1025499.gumroad.com/",
+      "status": "live"
+    }
+  },
+  "boards": {
+    "joint":      {"name": "Joint Pain Relief Tips",       "id": "1054053556478197666", "ebook": "stiffnomore"},
+    "sleep":      {"name": "Better Sleep Tips for Adults", "id": "1054053556478197667", "ebook": "profile"},
+    "stress":     {"name": "Stress Relief & Calm Mind",    "id": "1054053556478197668", "ebook": "profile"},
+    "gut":        {"name": "Gut Health Tips",              "id": "1054053556478197669", "ebook": "profile"},
+    "energy":     {"name": "Natural Energy Tips",          "id": "1054053556478197670", "ebook": "profile"},
+    "emotional":  {"name": "Emotional Eating Help",        "id": "1054053556478197671", "ebook": "profile"},
+    "habits":     {"name": "Healthy Habits After 40",      "id": "1054053556478197672", "ebook": "stiffnomore"},
+    "psychology": {"name": "Psychology Facts & Mindset",   "id": "1054053556478197673", "ebook": "profile"}
+  }
+}
