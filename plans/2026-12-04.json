@@ -65,25 +65,32 @@
    "alt": "Myth vs fact pin about quick breathing for stress relief"
   },
   {
-   "id": "gut-5-habits-v1",
+   "id": "gut-6-habits-grid-v1",
    "board": "gut",
    "ebook": "profile",
-   "template": "signs",
+   "template": "grid",
    "type": "image",
-   "date": "2026-12-04",
-   "time": "07:45",
-   "kicker": "Gut health",
-   "headline": "5 Everyday Habits Your Gut Will Love",
+   "gtheme": "forest",
+   "headline": "6 Daily Habits Your [Gut] Will Love",
+   "sub": "Simple, easy, every day",
+   "icon": "1f957",
+   "note": "Happy gut, happy you!",
    "items": [
-    "Eat more fiber | fruit, veggies, beans, whole grains",
-    "Drink water through the day",
-    "Add yogurt or kefir | foods with live cultures",
-    "Take a short walk after meals",
-    "Eat slowly and chew well"
+    "Eat more fiber | fruit, veggies, beans, whole grains | 1f966",
+    "Drink water | sip through the day | 1f964",
+    "Add yogurt or kefir | foods with live cultures | 1f95b",
+    "Walk after meals | a short walk may help digestion | 1f6b6",
+    "Eat slowly | chew well, don't rush | 1f37d",
+    "Cut back on fast food | choose more whole foods | 1f354"
    ],
-   "title": "5 Everyday Habits for a Happy Gut (Simple Gut Health Tips)",
-   "desc": "Simple gut health tips for everyday life: more fiber, enough water, foods with live cultures, a walk after meals and eating slowly. Easy digestion-friendly habits for adults over 40. Free health guides at the link.",
-   "alt": "Checklist pin with 5 everyday gut health habits"
+   "footer": "Your gut talks. [Listen to it.]",
+   "sticker": "Save this pin!",
+   "source": "Harvard Health, Mayo Clinic",
+   "title": "6 Daily Habits Your Gut Will Love (Simple Gut Health Tips)",
+   "desc": "Simple gut health habits for every day: more fiber, enough water, yogurt or kefir, a short walk after meals, eating slowly and less fast food. Easy digestion-friendly tips for adults over 40. Free health guides at the link.",
+   "alt": "Infographic with 6 daily habits for a healthy gut",
+   "date": "2026-12-04",
+   "time": "07:45"
   },
   {
    "id": "joint-30day-teaser-v1",

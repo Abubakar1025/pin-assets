@@ -199,6 +199,14 @@ def main():
         THEME = p.get("theme") or list(PIN_THEMES)[int(hashlib.md5(p["id"].encode()).hexdigest(), 16) % len(PIN_THEMES)]
         n = len(p.get("items", [])) or 3
         out = os.path.join(pdir, p["id"] + ".jpg")
+        if p["template"] == "grid":
+            sys.path.insert(0, SYS); import gridmaker
+            outs = [(out, 1000, 1500, 1.5)]
+            if "--fb" in sys.argv:
+                os.makedirs(os.path.join(odir, "facebook"), exist_ok=True)
+                outs.append((os.path.join(odir, "facebook", p["id"] + ".jpg"), 1080, 1080, 1.5))
+            gridmaker.make(p, outs)
+            continue
         render([page(p, 1000, 1500)], 1000, 1500, n, [out])
         if "--fb" in sys.argv:
             os.makedirs(os.path.join(odir, "facebook"), exist_ok=True)

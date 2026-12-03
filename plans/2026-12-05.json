@@ -2,26 +2,32 @@
  "batch": "2026-12-05",
  "pins": [
   {
-   "id": "energy-3pm-slump-v1",
+   "id": "energy-tired-afternoon-grid-v1",
    "board": "energy",
    "ebook": "profile",
-   "template": "tips",
+   "template": "grid",
    "type": "image",
-   "date": "2026-12-05",
-   "time": "05:30",
-   "kicker": "Energy tips",
-   "headline": "Beat the 3 PM Slump",
-   "sub": "5 simple fixes that don't need more coffee",
+   "gtheme": "navy",
+   "headline": "Why You Feel [Tired] Every Afternoon",
+   "sub": "And the easy fix for each",
+   "icon": "1f634",
+   "note": "No extra coffee needed!",
    "items": [
-    "Drink a glass of water | feeling tired can be a sign of low fluids",
-    "Take a 10-minute walk outside",
-    "Pair carbs with protein at lunch",
-    "Get daylight early in the morning",
-    "Keep caffeine to the early afternoon | late caffeine can disrupt sleep"
+    "Low on fluids | sip water through the day | 1f4a7",
+    "Heavy carb lunch | add protein and fiber | 1f35d",
+    "Sitting for hours | get up for a 10-min walk | 1fa91",
+    "Short on sleep | most adults need 7+ hours | 1f6cf",
+    "Late caffeine | stop by early afternoon | 2615",
+    "No daylight | step outside in the morning | 1f305"
    ],
-   "title": "Beat the 3 PM Slump: 5 Natural Energy Tips (No Extra Coffee)",
-   "desc": "Always tired in the afternoon? Try these 5 natural energy tips: water, a short walk, a balanced lunch with protein, morning daylight and earlier caffeine. Simple energy habits for adults over 40. Free health guides at the link.",
-   "alt": "Pin with 5 natural tips to beat the afternoon energy slump"
+   "footer": "Small fixes. [Big energy.]",
+   "sticker": "Save this pin!",
+   "source": "CDC, Sleep Foundation",
+   "title": "Why You Feel Tired Every Afternoon (6 Easy Energy Fixes)",
+   "desc": "Always tired after lunch? Common causes include low fluids, a heavy carb lunch, too much sitting, short sleep, late caffeine and no daylight. Try these easy natural energy fixes. Free health guides at the link.",
+   "alt": "Infographic with 6 reasons for afternoon tiredness and easy fixes",
+   "date": "2026-12-05",
+   "time": "05:30"
   },
   {
    "id": "emotional-cravings-myth-v1",
