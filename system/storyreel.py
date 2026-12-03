@@ -20,7 +20,8 @@ import reelmaker as rm  # reuse tts, music, sfx
 
 W, H, FPS, SR = 1080, 1920, 30, rm.SR
 FONT_CAP = os.path.join(HERE, "fonts", "Poppins-Bold.ttf")
-FONT_TOP = os.path.join(HERE, "fonts", "ArchivoBlack-Regular.ttf")
+FONT_TOP = FONT_CAP
+FONT_VF = os.path.join(HERE, "fonts", "Montserrat-VF.ttf")
 YELLOW, WHITE, BLACK = (255, 214, 10), (255, 255, 255), (0, 0, 0)
 CAP_Y = 1180          # centre line of captions (keeps clear of Facebook bottom UI)
 XF = 0.35             # cross-fade seconds
@@ -74,53 +75,76 @@ def bottom_scrim():
     return im
 
 
-def draw_caption(base, words, active, pop):
-    """words: list of str; active: index highlighted; pop: 0..1 entry animation."""
-    size = 92
+def vf(size, wght=900):
+    f = ImageFont.truetype(FONT_VF, size)
+    try: f.set_variation_by_axes([wght])
+    except Exception: pass
+    return f
+
+
+def draw_caption(base, words, active, pop, accent):
+    """words: list of (text, is_key). Sentence case, soft shadow, thin outline, active word pops in accent colour."""
+    size = 104
     d = ImageDraw.Draw(base)
     while True:
-        f = fnt(FONT_CAP, size)
-        text = " ".join(words).upper()
-        if d.textlength(text, font=f) <= 940 or size <= 56:
-            break
+        f = vf(size)
+        text = " ".join(w[0] for w in words)
+        if d.textlength(text, font=f) <= 960 or size <= 60: break
         size -= 4
-    sp = d.textlength(" ", font=f)
-    widths = [d.textlength(w.upper(), font=f) for w in words]
+    sp = d.textlength(" ", font=f) * 1.25
+    widths = [d.textlength(w[0], font=f) for w in words]
     total = sum(widths) + sp * (len(words) - 1)
-    layer = Image.new("RGBA", (W, 260), (0, 0, 0, 0))
-    ld = ImageDraw.Draw(layer)
-    x, y = (W - total) / 2, 70
-    for i, w in enumerate(words):
-        col = YELLOW if i == active else WHITE
-        ld.text((x + 5, y + 7), w.upper(), font=f, fill=(0, 0, 0, 140), stroke_width=12, stroke_fill=(0, 0, 0, 140))
-        ld.text((x, y), w.upper(), font=f, fill=col, stroke_width=11, stroke_fill=BLACK)
+    LW, LH = 1080, 300
+    layer = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+    sh = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+    x = (LW - total) / 2; y = 90
+    for i, (w, key) in enumerate(words):
+        col = accent if (i == active or key) else WHITE
+        scale = 1.0 + (0.14 * (1 - ease(pop)) + 0.06) if i == active else 1.0
+        wl = Image.new("RGBA", (int(widths[i]) + 80, 230), (0, 0, 0, 0))
+        wd = ImageDraw.Draw(wl)
+        wd.text((40, 40), w, font=f, fill=col, stroke_width=6, stroke_fill=(10, 10, 20, 255))
+        sd = ImageDraw.Draw(sh)
+        sd.text((x + 0, y + 10), w, font=f, fill=(0, 0, 0, 200), stroke_width=10, stroke_fill=(0, 0, 0, 200))
+        if scale != 1.0:
+            wl = wl.resize((int(wl.width * scale), int(wl.height * scale)), Image.BICUBIC)
+            ox = (wl.width - (int(widths[i]) + 80)) / 2; oy = (wl.height - 230) / 2
+        else: ox = oy = 0
+        layer.alpha_composite(wl, (max(0, int(x - 40 - ox)), max(0, int(y - 40 - oy))))
         x += widths[i] + sp
-    s = 0.86 + 0.14 * ease(pop)
-    if s < 0.999:
-        layer = layer.resize((int(W * s), int(260 * s)), Image.BICUBIC)
-    base.alpha_composite(layer, ((W - layer.width) // 2, CAP_Y - layer.height // 2))
+    sh = sh.filter(ImageFilter.GaussianBlur(9))
+    sh.alpha_composite(layer)
+    k = 0.90 + 0.10 * ease(pop)
+    if k < 0.999: sh = sh.resize((int(LW * k), int(LH * k)), Image.BICUBIC)
+    base.alpha_composite(sh, ((W - sh.width) // 2, CAP_Y - sh.height // 2))
 
 
-def draw_top(base, text, alpha, y=190, size=84):
-    if not text or alpha <= 0.01:
-        return
-    f = fnt(FONT_TOP, size)
+def draw_top(base, text, alpha, accent, y=190, size=78):
+    """Hook label: white bold text on a rounded accent-tinted card."""
+    if not text or alpha <= 0.01: return
+    f = vf(size, 900)
     d0 = ImageDraw.Draw(base)
     lines, cur = [], ""
-    for w in text.upper().split():
+    for w in text.split():
         t = (cur + " " + w).strip()
-        if d0.textlength(t, font=f) <= 900 or not cur: cur = t
+        if d0.textlength(t, font=f) <= 800 or not cur: cur = t
         else: lines.append(cur); cur = w
     lines.append(cur)
-    lh = int(size * 1.12)
-    layer = Image.new("RGBA", (W, lh * len(lines) + 40), (0, 0, 0, 0))
+    lh = int(size * 1.2); pad = 34
+    bw = int(max(d0.textlength(l, font=f) for l in lines)) + pad * 2
+    bh = lh * len(lines) + pad
+    layer = Image.new("RGBA", (W, bh + 20), (0, 0, 0, 0))
     ld = ImageDraw.Draw(layer)
+    x0 = (W - bw) // 2
+    ld.rounded_rectangle([x0, 0, x0 + bw, bh], radius=34, fill=accent + (235,))
     for i, ln in enumerate(lines):
-        tw = ld.textlength(ln, font=f); x = (W - tw) / 2
-        ld.text((x + 4, i * lh + 8), ln, font=f, fill=(0, 0, 0, 150), stroke_width=12, stroke_fill=(0, 0, 0, 150))
-        ld.text((x, i * lh + 4), ln, font=f, fill=YELLOW, stroke_width=10, stroke_fill=BLACK)
-    a = layer.getchannel("A").point(lambda v: int(v * alpha)); layer.putalpha(a)
-    base.alpha_composite(layer, (0, y))
+        tw = ld.textlength(ln, font=f)
+        ld.text(((W - tw) / 2, pad // 2 + i * lh - 4), ln, font=f, fill=(20, 20, 30) if sum(accent) > 450 else WHITE)
+    layer.putalpha(layer.getchannel("A").point(lambda v: int(v * alpha)))
+    base.alpha_composite(layer, (0, y + int((1 - alpha) * -30)))
+
+
+def _wt_unused(): pass
 
 
 def word_times(text, start, dur):
@@ -141,7 +165,7 @@ def chunk(words):
     out, cur = [], []
     for w in words:
         cur.append(w)
-        if len(cur) >= 3 or w[1].endswith((".", "?", "!", ",")):
+        if len(cur) >= 3 or w[1][0].endswith((".", "?", "!", ",")):
             out.append(cur); cur = []
     if cur:
         if out and len(cur) == 1 and len(out[-1]) < 3: out[-1] += cur
@@ -152,8 +176,10 @@ def chunk(words):
 def render(r, batch, root):
     voice, speed = r.get("voice", "am_michael"), r.get("speed", 0.92)
     scenes = r["scenes"]
-    lines = [s["vo"] for s in scenes]
+    raw = [s["vo"] for s in scenes]
+    lines = [l.replace("*", "") for l in raw]
     clips = rm.tts(lines, voice, speed)
+    accent = tuple(r.get("accent", (255, 196, 0)))
     gap, t = 0.30, 0.25
     segs = []
     for i, c in enumerate(clips):
@@ -188,7 +214,7 @@ def render(r, batch, root):
     # caption chunks
     allw = []
     for i, sg in enumerate(segs):
-        for st, w in word_times(lines[i], sg["vo"], sg["dur"]): allw.append((st, w))
+        for (st, w), rw in zip(word_times(lines[i], sg["vo"], sg["dur"]), raw[i].split()): allw.append((st, (w, "*" in rw)))
     chunks = chunk(allw)
     # ---- render ----
     out = os.path.join(root, "pins", batch, r["id"] + ".mp4")
@@ -197,37 +223,45 @@ def render(r, batch, root):
                            "-i", f"{tmp}/a.wav", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
                            "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out + ".tmp.mp4"], stdin=subprocess.PIPE)
     nf = int(total * FPS)
+    TR = ["zoom", "slide", "fade", "zoom", "slide", "fade"]
     for fi in range(nf):
         tt = fi / FPS
-        si = max(i for i, sg in enumerate(segs) if sg["start"] - (XF if i else 0) <= tt) if tt >= segs[0]["start"] - 0 else 0
+        si = max([i for i, sg in enumerate(segs) if sg["start"] - (XF if i else 0) <= tt] or [0])
         sg = segs[si]
         dur_i = sg["end"] - sg["start"] + (XF if si < len(segs) - 1 else 0)
         frame = camera(imgs[si], tt - sg["start"], dur_i, si).convert("RGBA")
-        # cross-fade in from previous scene
-        if si > 0 and tt < sg["start"] + 0.0 + XF * 0:
-            pass
         if si > 0:
             k = (tt - (sg["start"] - XF)) / XF
             if k < 1:
                 prev = camera(imgs[si - 1], tt - segs[si - 1]["start"], segs[si - 1]["end"] - segs[si - 1]["start"] + XF, si - 1).convert("RGBA")
-                frame = Image.blend(prev, frame, ease(k))
+                e = ease(k); kind = scenes[si].get("tr", TR[si % len(TR)])
+                if kind == "slide":
+                    out_f = prev.copy(); out_f.alpha_composite(frame, (int(W * (1 - e)), 0)); frame = out_f
+                elif kind == "zoom":
+                    z = 1.25 - 0.25 * e
+                    zi = frame.resize((int(W * z), int(H * z)), Image.BILINEAR)
+                    zi = zi.crop(((zi.width - W) // 2, (zi.height - H) // 2, (zi.width - W) // 2 + W, (zi.height - H) // 2 + H))
+                    frame = Image.blend(prev, zi, e)
+                else:
+                    frame = Image.blend(prev, frame, e)
         frame.alpha_composite(vig); frame.alpha_composite(scrim)
         sc = scenes[si]
         if sc.get("top"):
-            a = ease((tt - sg["start"]) / 0.35) * (1 - ease((tt - (sg["end"] - 0.3)) / 0.3))
-            draw_top(frame, sc["top"], a)
-        if sc.get("badge"):
-            draw_top(frame, sc["badge"], ease((tt - sg["start"]) / 0.3), y=110, size=70)
+            a_ = ease((tt - sg["start"]) / 0.35) * (1 - ease((tt - (sg["end"] - 0.3)) / 0.3))
+            draw_top(frame, sc["top"], a_, accent)
         if si == len(scenes) - 1 and r.get("end_text"):
-            draw_top(frame, r["end_text"], ease((tt - sg["start"] - 0.8) / 0.4), y=300, size=76)
-        # caption
+            draw_top(frame, r["end_text"], ease((tt - sg["start"] - 0.5) / 0.4), accent, y=300, size=70)
         cur = None
         for ch in chunks:
             if ch[0][0] <= tt: cur = ch
             else: break
         if cur and tt < segs[-1]["end"] - 0.2:
             act = max(i for i, w in enumerate(cur) if w[0] <= tt)
-            draw_caption(frame, [w[1] for w in cur], act, (tt - cur[0][0]) / 0.12)
+            wstart = cur[act][0]
+            draw_caption(frame, [w[1] for w in cur], act, (tt - wstart) / 0.14, accent)
+        # progress bar (retention cue)
+        pw = int(W * min(1, tt / total))
+        ImageDraw.Draw(frame).rectangle([0, 0, pw, 10], fill=accent + (255,))
         ff.stdin.write(frame.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
     os.replace(out + ".tmp.mp4", out)
