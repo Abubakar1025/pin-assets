@@ -232,7 +232,7 @@ def render(p, batch):
     for i, sg in enumerate(segs[1:-1], 1):
         add(fx, sfx_whoosh(), sg["start"] - 0.05, 0.45); add(fx, sfx_pop(), sg["start"] + 0.18, 0.8); add(fx, sfx_tick(), sg["start"] + 0.45, 0.8)
     add(fx, sfx_ding(), segs[-1]["start"] + 0.1, 0.9)
-    m = music(N / SR)[:N]
+    m = music(N / SR + 1)[:N]
     venv = np.convolve(np.abs(vo), np.ones(2400) / 2400, mode="same")
     duck = 1 - 0.65 * np.clip(venv / (venv.max() + 1e-6) * 3, 0, 1)
     mix = vo + fx * 0.8 + m * 0.13 * duck

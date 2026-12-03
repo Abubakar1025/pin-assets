@@ -48,7 +48,8 @@ def build(p, w, h, tmp):
     em = int(min(tile_h * (0.46 if h / w > 1.2 else 0.34), tile_w * 0.5))
     lab = int(min(34 * s, tile_w / 9.5)) if cols == 3 else int(min(40 * s, tile_w / 10))
     det = int(lab * 0.72)
-    hs = int(p.get("hsize", 92) * s * (0.85 if h / w <= 1.2 else 1))
+    hlen = len(re.sub(r"[\[\]]", "", p["headline"]))
+    hs = int(p.get("hsize", min(92, 2900 / max(hlen, 20))) * s * (0.85 if h / w <= 1.2 else 1))
     jag = "polygon(0% 6%, 4% 0%, 18% 4%, 33% 0%, 50% 5%, 67% 1%, 82% 5%, 96% 0%, 100% 7%, 99% 93%, 95% 100%, 80% 95%, 64% 100%, 48% 96%, 31% 100%, 15% 95%, 3% 100%, 0% 92%)"
     css = f"""
 @font-face{{font-family:Anton;src:url(file://{SYS}/fonts/Anton-Regular.ttf)}}
