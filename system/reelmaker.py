@@ -363,10 +363,30 @@ def render(p, batch):
     return out, total
 
 def main():
-    plan = json.load(open(sys.argv[1])); ids = sys.argv[2:]
+    plan = json.load(open(sys.argv[1])); ids = [a for a in sys.argv[2:] if not a.startswith("--")]
     for p in plan["pins"]:
         if (ids and p["id"] in ids) or (not ids and p.get("type") == "video"):
             o, d = render(p, plan["batch"]); print(f"OK {o} {d:.1f}s")
+        if p.get("still_video"):
+            print("OK", still_video(p, plan["batch"]))
 
+
+def still_video(p, batch, seconds=None):
+    """Image + music video (user-approved format): the finished pin image, soft fade in/out,
+    lo-fi music bed. 2:3 at 1080x1620 (Pinterest/Facebook accept it). Length scales with text."""
+    import soundfile as sf
+    img = os.path.join(ROOT, "pins", batch, p["id"] + ".jpg")
+    out = os.path.join(ROOT, "pins", batch, p["id"] + "-music.mp4")
+    n_items = len(p.get("items", [])) or 4
+    seconds = seconds or max(10, min(20, 6 + n_items))
+    m = music(seconds + 1)[: int(seconds * SR)]
+    e = np.ones_like(m); f = int(1.5 * SR); e[:f] = np.linspace(0, 1, f); e[-f:] = np.linspace(1, 0, f)
+    tmp = f"/tmp/still_{p['id']}.wav"; sf.write(tmp, m * e * 0.6, SR)
+    vf = f"scale=1080:1620:flags=lanczos,format=yuv420p,loop=-1:1,trim=duration={seconds},fade=t=in:st=0:d=0.6,fade=t=out:st={seconds-0.8}:d=0.8"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "30", "-i", img, "-i", tmp, "-vf", vf, "-c:v", "libx264",
+                    "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                    "-shortest", "-movflags", "+faststart", out + ".tmp.mp4"], check=True)
+    os.replace(out + ".tmp.mp4", out)
+    return out
 if __name__ == "__main__":
     main()

@@ -26,3 +26,9 @@ Emoji graphics: Twemoji by Twitter, Inc and other contributors, CC-BY 4.0.
 
 ## List template (viral numbered-list style)
 `template: "list"` (system/listmaker.py): white page, big headline, highlighted pill phrase with burst marks, heart divider, numbered circles + bar, colored lead phrase, optional mid pill ("== BECAUSE, =="), optional side illustration, bottom takeaway pill, brand line. Themes: navy, pink, green, purple, teal. Example plan: system/examples-list.json. Facebook copy 1080x1512.
+
+## QA (run before every approval)
+`python3 system/qa.py plans/<batch>.json` must print QA PASS: spelling, doubled words, headline number vs item count, banned health claims, sources, title length, files present and full size. Then look at the contact sheet and reel frames by eye.
+
+## Image + music video
+Set `"still_video": true` on any image pin (best: list/grid) and run reelmaker: makes `<id>-music.mp4` (1080x1620, 10-20 s, soft fades, lo-fi music). Use as an extra Pinterest video pin or Facebook reel.
