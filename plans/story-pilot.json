@@ -1,0 +1,41 @@
+{
+ "batch": "story-pilot",
+ "reels": [
+  {
+   "id": "eyes-story",
+   "accent": [
+    255,
+    196,
+    0
+   ],
+   "end_text": "Follow for daily eye tips",
+   "scenes": [
+    {
+     "image": "art/eyes-story/1.png",
+     "vo": "Your eyes may be *warning* you... and most people ignore it.",
+     "top": "3 eye signs not to ignore"
+    },
+    {
+     "image": "art/eyes-story/2.png",
+     "vo": "Flickering *light spots*? Don't brush them off."
+    },
+    {
+     "image": "art/eyes-story/3.png",
+     "vo": "Words *blurry*, even with new glasses? That matters too."
+    },
+    {
+     "image": "art/eyes-story/4.png",
+     "vo": "A dark *curtain* creeping in from the side? Never wait on that one."
+    },
+    {
+     "image": "art/eyes-story/5.png",
+     "vo": "These can be linked to eye-health changes. Only an eye doctor can tell."
+    },
+    {
+     "image": "art/eyes-story/6.png",
+     "vo": "Book a checkup this week. *Save this,* and send it to someone you love."
+    }
+   ]
+  }
+ ]
+}
