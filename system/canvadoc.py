@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
-"""Build Canva scripts .docx in the user's Final Script format: real Word bullets, every bullet exactly 2 lines, no em dashes."""
+"""Build Canva scripts .docx in the user's Final Script format: real Word bullets, every bullet one short line, short title, no em dashes."""
 import copy, sys, json, docx
 TEMPLATE = "/mnt/user-data/uploads/Organized/01_Final_Scripts/Final Script 151-200.docx"
 MAXL, MINL = 46, 22
 
 def check(s):
     errs = []
-    for b in s["bullets"]:
-        l1, l2 = b
-        for l in (l1, l2):
-            if not (MINL <= len(l) <= MAXL): errs.append(f"len {len(l)}: {l}")
-            if any(c in l for c in "—–→"): errs.append(f"dash: {l}")
+    if len(s.get("title", "")) > 30: errs.append("title too long")
+    for l in s["bullets"]:
+        if not (20 <= len(l) <= 36): errs.append(f"len {len(l)}: {l}")
+        if any(c in l for c in "—–→:"): errs.append(f"dash/colon: {l}")
     if not 8 <= len(s["bullets"]) <= 12: errs.append("bullet count")
     return errs
 
@@ -49,8 +48,8 @@ def build(scripts, out):
         if e: raise SystemExit("FORMAT ERRORS:\n" + "\n".join(e))
         newp(f"Heading {s['n']}: {s['heading']}", True)
         newp(f"Script {s['n']}:", True)
-        newp(s["title"][0] + "\n" + s["title"][1], True)
-        for l1, l2 in s["bullets"]: newp(l1 + "\n" + l2, False, btemplate)
+        newp(s["title"], True)
+        for l in s["bullets"]: newp(l, False, btemplate)
         newp(s["follow"])
         newp(f"Caption {s['n']}:", True)
         newp(s["caption"])
