@@ -8,7 +8,6 @@
    "template": "list",
    "type": "image",
    "ltheme": "navy",
-   "still_video": true,
    "date": "2026-12-08",
    "time": "05:30",
    "brand": "HEALTH MADE SIMPLE",
@@ -73,7 +72,6 @@
    "template": "list",
    "type": "image",
    "ltheme": "teal",
-   "still_video": true,
    "date": "2026-12-08",
    "time": "06:30",
    "brand": "HEALTH MADE SIMPLE",
@@ -99,7 +97,6 @@
    "template": "list",
    "type": "image",
    "ltheme": "pink",
-   "still_video": true,
    "date": "2026-12-08",
    "time": "07:00",
    "brand": "HEALTH MADE SIMPLE",
@@ -117,6 +114,87 @@
    "title": "Always Cold When Others Are Comfortable? Possible Reasons",
    "desc": "A slow thyroid, low iron or poor circulation can make you feel cold. A simple blood test can check. Ask your doctor if you are often cold and tired. Educational only, not medical advice.",
    "alt": "List of 5 possible reasons you feel cold indoors"
+  },
+  {
+   "id": "memory-reel",
+   "board": "psychology",
+   "ebook": "profile",
+   "template": "tips",
+   "type": "video",
+   "voice": "am_michael",
+   "speed": 0.92,
+   "date": "2026-12-08",
+   "time": "06:30",
+   "brand": "HEALTH MADE SIMPLE",
+   "kicker": "3 memory habits",
+   "headline": "Protect Your Memory",
+   "sub": "Simple habits after 50",
+   "items": [
+    "Stay social | time with friends",
+    "Keep moving | a daily walk",
+    "Protect your sleep | memories sort overnight"
+   ],
+   "vo": [
+    "Want to protect your memory? Try these three habits.",
+    "One. Stay social. Time with friends is linked to slower memory decline.",
+    "Two. Keep moving. A daily walk supports blood flow to your brain.",
+    "Three. Protect your sleep, because your brain sorts memories while you rest.",
+    "Which one will you start with this week?"
+   ],
+   "icons": [
+    "1f9e0",
+    "2615",
+    "1f6b6",
+    "1f319",
+    "1f4cc"
+   ],
+   "end_title": "Which one first?",
+   "cta_line": "Tell us in the comments",
+   "title": "Does Coffee With a Friend Help Your Memory?",
+   "desc": "Time with friends, a daily walk and good sleep support memory. Educational only, not medical advice.",
+   "alt": "3 habits that protect memory"
+  },
+  {
+   "id": "cold-reel",
+   "board": "habits",
+   "ebook": "profile",
+   "template": "tips",
+   "type": "video",
+   "voice": "am_michael",
+   "speed": 0.92,
+   "date": "2026-12-08",
+   "time": "07:00",
+   "brand": "HEALTH MADE SIMPLE",
+   "kicker": "4 possible reasons",
+   "headline": "Always Cold?",
+   "sub": "Even when others are comfortable",
+   "items": [
+    "A slow thyroid | can leave you cold",
+    "Low iron | can leave you chilly",
+    "Poor circulation | cold hands and feet",
+    "Age | the body holds heat less well"
+   ],
+   "vo": [
+    "Always cold when others are comfortable? Here are four possible reasons.",
+    "One. A slow thyroid can leave you cold.",
+    "Two. Low iron can leave you chilly.",
+    "Three. Poor circulation chills hands and feet.",
+    "Four. Age. The body holds heat less well.",
+    "Often cold and tired? Ask your doctor this month."
+   ],
+   "icons": [
+    "1f976",
+    "1f98b",
+    "1f969",
+    "1f9b6",
+    "1f9d3",
+    "1fa7a"
+   ],
+   "end_title": "Ask your doctor",
+   "cta_line": "If you are often cold and tired",
+   "title": "Always Cold When Others Are Comfortable? Possible Reasons",
+   "desc": "A slow thyroid, low iron or poor circulation can make you feel cold. Ask your doctor if you are often cold and tired. Educational only, not medical advice.",
+   "alt": "4 possible reasons you feel cold"
   }
  ]
 }

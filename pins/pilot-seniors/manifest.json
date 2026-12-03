@@ -62,5 +62,37 @@
   "alt": "List of 5 possible reasons you feel cold indoors",
   "link": "https://abubakar1025499.gumroad.com/?utm_source=pinterest&utm_medium=pin&utm_campaign=profile&utm_content=cold-card",
   "ebook": "profile"
+ },
+ {
+  "id": "memory-reel",
+  "date": "2026-12-08",
+  "time": "06:30",
+  "board": "Psychology Facts & Mindset",
+  "boardServiceId": "1054053556478197673",
+  "type": "video",
+  "image": "https://abubakar1025.github.io/pin-assets/pins/pilot-seniors/memory-reel.jpg",
+  "video": "https://abubakar1025.github.io/pin-assets/pins/pilot-seniors/memory-reel.mp4",
+  "video_cover": "https://abubakar1025.github.io/pin-assets/pins/pilot-seniors/memory-reel-cover.jpg",
+  "title": "Does Coffee With a Friend Help Your Memory?",
+  "description": "Time with friends, a daily walk and good sleep support memory. Educational only, not medical advice.",
+  "alt": "3 habits that protect memory",
+  "link": "https://abubakar1025499.gumroad.com/?utm_source=pinterest&utm_medium=video&utm_campaign=profile&utm_content=memory-reel",
+  "ebook": "profile"
+ },
+ {
+  "id": "cold-reel",
+  "date": "2026-12-08",
+  "time": "07:00",
+  "board": "Healthy Habits After 40",
+  "boardServiceId": "1054053556478197672",
+  "type": "video",
+  "image": "https://abubakar1025.github.io/pin-assets/pins/pilot-seniors/cold-reel.jpg",
+  "video": "https://abubakar1025.github.io/pin-assets/pins/pilot-seniors/cold-reel.mp4",
+  "video_cover": "https://abubakar1025.github.io/pin-assets/pins/pilot-seniors/cold-reel-cover.jpg",
+  "title": "Always Cold When Others Are Comfortable? Possible Reasons",
+  "description": "A slow thyroid, low iron or poor circulation can make you feel cold. Ask your doctor if you are often cold and tired. Educational only, not medical advice.",
+  "alt": "4 possible reasons you feel cold",
+  "link": "https://abubakar1025499.gumroad.com/?utm_source=pinterest&utm_medium=video&utm_campaign=profile&utm_content=cold-reel",
+  "ebook": "profile"
  }
 ]
