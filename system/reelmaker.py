@@ -145,9 +145,26 @@ def fit_lines(draw, text, kind, start, maxw, maxlines):
         size -= 6
     f = F(kind, size); return f, wrap(draw, text, f, maxw)
 
-def make_bg():
+THEMES = {
+    "sage":  dict(top=(250, 246, 238), bot=(232, 239, 228), ink=(42, 58, 46), acc=(200, 115, 79), brand=(63, 87, 68), muted=(90, 105, 92), track=(220, 228, 216), stroke=(255, 255, 255), blobs=[(190, 214, 192), (244, 205, 186), (214, 228, 205), (246, 222, 200)]),
+    "night": dict(top=(22, 30, 54), bot=(44, 40, 86), ink=(245, 243, 255), acc=(255, 183, 77), brand=(200, 205, 240), muted=(190, 196, 225), track=(60, 66, 104), stroke=(22, 30, 54), blobs=[(90, 80, 170), (60, 110, 180), (120, 80, 160), (70, 90, 150)]),
+    "peach": dict(top=(255, 240, 230), bot=(252, 214, 196), ink=(74, 42, 32), acc=(226, 88, 70), brand=(140, 80, 60), muted=(120, 85, 70), track=(245, 210, 195), stroke=(255, 255, 255), blobs=[(255, 200, 170), (255, 225, 190), (250, 180, 160), (255, 215, 200)]),
+    "mint":  dict(top=(246, 252, 249), bot=(214, 242, 232), ink=(16, 70, 64), acc=(0, 150, 136), brand=(16, 90, 80), muted=(60, 110, 100), track=(200, 232, 222), stroke=(255, 255, 255), blobs=[(170, 230, 210), (200, 240, 225), (160, 220, 230), (220, 245, 200)]),
+}
+STYLE_KEYS = {"theme": list(THEMES), "caption": ["color", "box"], "entry": ["slide", "drop", "zoom"]}
+
+def pick_style(p):
+    import hashlib
+    st = dict(p.get("style", {}))
+    h = int(hashlib.md5(p["id"].encode()).hexdigest(), 16)
+    for i, (k, opts) in enumerate(STYLE_KEYS.items()):
+        st.setdefault(k, opts[(h >> (i * 4)) % len(opts)])
+    if p.get("board") == "sleep" and "style" not in p: st["theme"] = "night"
+    return st
+
+def make_bg(th):
     y = np.linspace(0, 1, H)[:, None]
-    top, bot = np.array(CREAM, np.float32), np.array((232, 239, 228), np.float32)
+    top, bot = np.array(th["top"], np.float32), np.array(th["bot"], np.float32)
     g = top * (1 - y)[..., None] + bot * y[..., None]
     g = np.repeat(g, W, axis=1)
     return Image.fromarray(g.astype(np.uint8), "RGB")
@@ -187,6 +204,9 @@ def text_layer(lines, fnt, color, spacing=1.12, align="center", width=W):
 # ---------- reel ----------
 def render(p, batch):
     voice, speed = p.get("voice", "af_heart"), p.get("speed", 1.0)
+    st = pick_style(p); th = THEMES[st["theme"]]
+    SAGE_D, TERRA, SAGE, MUTED, TRACK, STROKE = th["ink"], th["acc"], th["brand"], th["muted"], th["track"], th["stroke"]
+    print("style", st)
     lines = build_script(p)
     clips = tts(lines, voice, speed)
     items = p.get("items", [])
@@ -234,19 +254,19 @@ def render(p, batch):
             chunks.append(cur); cur = []
     if cur: chunks.append(cur)
     # ---- static assets ----
-    bg = make_bg()
+    bg = make_bg(th)
     dummy = ImageDraw.Draw(bg)
-    blobs = [(blob(260, (190, 214, 192), 120), 160, 420, 0.35, 0), (blob(210, (244, 205, 186), 130), 920, 1450, 0.28, 2), (blob(150, (214, 228, 205), 120), 880, 300, 0.4, 4), (blob(120, (246, 222, 200), 110), 140, 1700, 0.5, 1)]
+    bc = th["blobs"]; blobs = [(blob(260, bc[0], 120), 160, 420, 0.35, 0), (blob(210, bc[1], 130), 920, 1450, 0.28, 2), (blob(150, bc[2], 120), 880, 300, 0.4, 4), (blob(120, bc[3], 110), 140, 1700, 0.5, 1)]
     kick_f = F("Black", 38); brand_f = F("Bold", 34); num_f = F("Black", 92); cap_f = F("Black", 92)
     hook_font, hook_lines = fit_lines(dummy, p["headline"], "serif", 120, 940, 3)
     hook_layer = text_layer(hook_lines, hook_font, SAGE_D)
-    sub_layer = text_layer(wrap(dummy, p.get("sub", ""), F("SemiBold", 50), 900), F("SemiBold", 50), (90, 105, 92)) if p.get("sub") else None
+    sub_layer = text_layer(wrap(dummy, p.get("sub", ""), F("SemiBold", 50), 900), F("SemiBold", 50), MUTED) if p.get("sub") else None
     item_layers = []
     for it in items:
         main = it.split("|")[0].strip()
         f, ls = fit_lines(dummy, main, "serif", 92, 920, 2)
         small = it.split("|")[1].strip() if "|" in it else ""
-        item_layers.append((text_layer(ls, f, SAGE_D), text_layer(wrap(dummy, small, F("SemiBold", 46), 900), F("SemiBold", 46), (90, 105, 92)) if small else None))
+        item_layers.append((text_layer(ls, f, SAGE_D), text_layer(wrap(dummy, small, F("SemiBold", 46), 900), F("SemiBold", 46), MUTED) if small else None))
     cta1 = text_layer(["Save this pin"], F("serif", 110), SAGE_D)
     cta2 = text_layer(wrap(dummy, p.get("cta_line", "Free guide at the link"), F("Black", 64), 900), F("Black", 64), (255, 255, 255))
     em_big = [emoji(c, 330) for c in icons]
@@ -268,7 +288,7 @@ def render(p, batch):
         sg = segs[si]; lt = t - sg["start"]
         # header: brand + progress
         d.text((70, 92), p.get("brand", "Daily Health Guide"), font=brand_f, fill=SAGE)
-        d.rounded_rectangle((70, 150, W - 70, 162), 6, fill=(220, 228, 216))
+        d.rounded_rectangle((70, 150, W - 70, 162), 6, fill=TRACK)
         d.rounded_rectangle((70, 150, 70 + int((W - 140) * clamp(t / total)), 162), 6, fill=TERRA)
         # kicker pill
         kick = p.get("kicker", "").upper() if si == 0 or si == len(segs) - 1 else f"{p.get('kicker', '').upper()}  {si}/{len(items)}"
@@ -285,8 +305,10 @@ def render(p, batch):
         elif si < len(segs) - 1:  # ITEM
             i = si - 1; tl, sl = item_layers[i]
             slide = out_cubic(prog(lt, 0.0, 0.45))
-            cx = W / 2 + (1 - slide) * 300
-            es = out_back(prog(lt, 0.1, 0.55)); fl = 12 * math.sin(t * 2.4)
+            cx = W / 2 + ((1 - slide) * 300 if st["entry"] == "slide" else 0)
+            ey = -(1 - slide) * 400 if st["entry"] == "drop" else 0
+            es = out_back(prog(lt, 0.1, 0.55)); fl = 12 * math.sin(t * 2.4) + ey
+            if st["entry"] == "zoom": es = out_back(prog(lt, 0.0, 0.7), 2.6)
             paste_scaled(fr, card(500, 500), cx, 640 + fl, es)
             paste_scaled(fr, em_big[i + 1], cx, 640 + fl, es)
             bs = out_back(prog(lt, 0.25, 0.4))
@@ -319,13 +341,18 @@ def render(p, batch):
             yy = cy - len(ls) * f2.size * 0.6
             wi = 0
             for ln in ls:
-                lw = d.textlength(ln, font=f2); x = W / 2 - lw / 2
+                lw = d.textlength(ln, font=f2) + (28 * (len(ln.split()) - 1) if st["caption"] == "box" else 0); x = W / 2 - lw / 2
                 for w in ln.split():
                     wt = ch[min(wi, len(ch) - 1)][0]
                     col = TERRA if wt <= t < (ch[wi + 1][0] if wi + 1 < len(ch) else wt + 0.6) else SAGE_D
                     pop = out_back(prog(t, wt - 0.05, 0.2))
-                    d.text((x, yy - 10 * (pop - 1)), w, font=f2, fill=col, stroke_width=6, stroke_fill=(255, 255, 255))
-                    x += d.textlength(w + " ", font=f2); wi += 1
+                    if st["caption"] == "box" and col == TERRA:
+                        bw = d.textlength(w, font=f2)
+                        d.rounded_rectangle((x - 14, yy - 6, x + bw + 14, yy + f2.size * 1.05), 22, fill=TERRA)
+                        d.text((x, yy - 10 * (pop - 1)), w, font=f2, fill=(255, 255, 255))
+                    else:
+                        d.text((x, yy - 10 * (pop - 1)), w, font=f2, fill=col if st["caption"] == "color" else SAGE_D, stroke_width=6, stroke_fill=STROKE)
+                    x += d.textlength(w + " ", font=f2) + (28 if st["caption"] == "box" else 0); wi += 1
                 yy += f2.size * 1.15
         frame = fr.convert("RGB")
         if not cover_saved and t >= 1.4:

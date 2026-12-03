@@ -62,14 +62,26 @@ def dims(w, h):
                 bodytop=band + int(50 * s), gap=int(34 * s), is_=0, ip=int(100 * s), n=int(72 * s), nf=int(36 * s),
                 sm=int(30 * s), fs=int(72 * s), cs=int(40 * s), cw=int(360 * s))
 
+PIN_THEMES = {
+    "sage":  {},
+    "navy":  {"#3F5744": "#1F2A44", "#C8734F": "#E8963A", "#FAF6EE": "#F7F4EF", "#2A3A2E": "#1B2238", "#56735B": "#33416A", "#EADFCB": "#E9E4D8", "#E9EFE6": "#DCE2F2", "#E4ECE2": "#E3E8F3", "#F3E4DB": "#F8E9D8", "#A9532F": "#B86A1E", "#5B6B5E": "#5A6378"},
+    "plum":  {"#3F5744": "#4B2E4F", "#C8734F": "#E07A5F", "#FAF6EE": "#FBF5F3", "#2A3A2E": "#3A2340", "#56735B": "#6A4570", "#EADFCB": "#F1DCD6", "#E9EFE6": "#EBDDEE", "#E4ECE2": "#EFE4F0", "#F3E4DB": "#FBE3DC", "#A9532F": "#B4523A", "#5B6B5E": "#6B5A70"},
+    "teal":  {"#3F5744": "#1D5C63", "#C8734F": "#F4A259", "#FAF6EE": "#F5FAF8", "#2A3A2E": "#123B40", "#56735B": "#2C7A82", "#EADFCB": "#DDEFEA", "#E9EFE6": "#D7EEF0", "#E4ECE2": "#DFF1EE", "#F3E4DB": "#FCEBDA", "#A9532F": "#C27420", "#5B6B5E": "#4E6E70"},
+}
+THEME = "sage"
+
 def css(w, h, items=5):
     d = dims(w, h)
     s = w / 1000.0
     d["is"] = int((48 if items <= 4 else 44 if items <= 5 else 38) * s)
     d.pop("is_")
+    out_css = None
     if h / w < 1.4:
         d["is"] = int(d["is"] * 0.9); d["gap"] = int(d["gap"] * 0.8)
-    return CSS % d
+    c = CSS % d
+    for a, b in PIN_THEMES.get(THEME, {}).items():
+        c = c.replace(a, b)
+    return c
 
 def utm(url, p):
     q = urlencode({"utm_source": "pinterest", "utm_medium": p.get("type", "image") == "video" and "video" or "pin",
@@ -181,7 +193,10 @@ def main():
     os.makedirs(pdir, exist_ok=True); os.makedirs(odir, exist_ok=True)
     want_video = "--no-video" not in sys.argv
     pins = plan["pins"]
+    global THEME
+    import hashlib
     for p in pins:
+        THEME = p.get("theme") or list(PIN_THEMES)[int(hashlib.md5(p["id"].encode()).hexdigest(), 16) % len(PIN_THEMES)]
         n = len(p.get("items", [])) or 3
         out = os.path.join(pdir, p["id"] + ".jpg")
         render([page(p, 1000, 1500)], 1000, 1500, n, [out])
