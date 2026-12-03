@@ -95,7 +95,7 @@ body{{width:{w}px;height:{h}px;background:#fff;position:relative;overflow:hidden
 .y{{color:#FFEB1A}}
 .note{{position:absolute;left:{int(50*s)}px;right:{int(50*s)}px;bottom:{int(78*s)}px;text-align:center;color:#555;font-size:{int(19*s)}px}}
 .brand{{position:absolute;left:0;right:0;bottom:{int(26*s)}px;text-align:center;font-family:PB;font-size:{int(22*s)}px;letter-spacing:{int(5*s)}px;color:#111}}
-.brand:before,.brand:after{{content:"";display:inline-block;width:{int(300*s)}px;height:{int(4*s)}px;background:{rule};vertical-align:middle;margin:0 {int(20*s)}px;border-radius:3px}}
+.brand:before,.brand:after{{content:"";display:inline-block;width:{int(150*s)}px;height:{int(4*s)}px;background:{rule};vertical-align:middle;margin:0 {int(20*s)}px;border-radius:3px}}
 """
     top = (f'<div class="top"><div class="h1">{E(p["headline"])}</div>'
            f'<div class="pillw"><span class="bl">{burst("l", dark, s)}</span><span class="pill">{E(p["pill"])}</span><span class="br">{burst("r", dark, s)}</span></div>'

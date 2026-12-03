@@ -267,7 +267,7 @@ def render(p, batch):
         f, ls = fit_lines(dummy, main, "serif", 92, 920, 2)
         small = it.split("|")[1].strip() if "|" in it else ""
         item_layers.append((text_layer(ls, f, SAGE_D), text_layer(wrap(dummy, small, F("SemiBold", 46), 900), F("SemiBold", 46), MUTED) if small else None))
-    cta1 = text_layer(["Save this pin"], F("serif", 110), SAGE_D)
+    cta1 = text_layer([p.get("end_title", "Save this pin")], F("serif", 110), SAGE_D)
     cta2 = text_layer(wrap(dummy, p.get("cta_line", "Free guide at the link"), F("Black", 64), 900), F("Black", 64), (255, 255, 255))
     em_big = [emoji(c, 330) for c in icons]
     pin_em = emoji("1f4cc", 150)

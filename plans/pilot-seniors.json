@@ -1,0 +1,122 @@
+{
+ "batch": "pilot-seniors",
+ "pins": [
+  {
+   "id": "eyes-card",
+   "board": "habits",
+   "ebook": "profile",
+   "template": "list",
+   "type": "image",
+   "ltheme": "navy",
+   "still_video": true,
+   "date": "2026-12-08",
+   "time": "05:30",
+   "brand": "HEALTH MADE SIMPLE",
+   "headline": "Quiet Habits That",
+   "pill": "Protect Your Eyes",
+   "items": [
+    "Wear sunglasses | outside, even on cloudy days.",
+    "Rest from screens | every 20 minutes, look far away.",
+    "Get a regular eye exam | some problems stay silent.",
+    "Eat leafy greens | like spinach and kale.",
+    "Skip smoking | it raises the risk of vision problems."
+   ],
+   "footer": "Small habits. [Clear sight.]",
+   "note": "Educational only, not medical advice. Sources: NIH, American Academy of Ophthalmology.",
+   "title": "3 Simple Habits to Protect Your Eyesight After 50",
+   "desc": "Sunglasses, screen breaks and a regular eye exam help protect your eyesight over the years. Educational only, not medical advice. Save this, then book that exam.",
+   "alt": "List of 5 habits that protect your eyes"
+  },
+  {
+   "id": "eyes-reel",
+   "board": "habits",
+   "ebook": "profile",
+   "template": "tips",
+   "type": "video",
+   "voice": "am_michael",
+   "speed": 0.92,
+   "date": "2026-12-08",
+   "time": "06:00",
+   "brand": "HEALTH MADE SIMPLE",
+   "kicker": "3 quiet habits",
+   "headline": "Protect Your Eyes",
+   "sub": "Simple habits after 50",
+   "items": [
+    "Wear sunglasses | even on cloudy days",
+    "Rest your eyes | every twenty minutes",
+    "Get an eye exam | some problems stay silent"
+   ],
+   "vo": [
+    "Three quiet habits that protect your eyes.",
+    "One. Wear sunglasses outside, even on cloudy days.",
+    "Two. Rest your eyes from screens every twenty minutes.",
+    "Three. Get a regular eye exam, because some problems stay silent.",
+    "Small habits protect your sight over the years. Save this, then book that exam."
+   ],
+   "icons": [
+    "1f576",
+    "1f576",
+    "1f4f1",
+    "1f441",
+    "1f453"
+   ],
+   "title": "3 Simple Habits to Protect Your Eyesight After 50",
+   "desc": "Sunglasses, screen breaks and a regular eye exam. Educational only, not medical advice.",
+   "alt": "3 habits that protect your eyes",
+   "end_title": "Save this",
+   "cta_line": "Then book your eye exam"
+  },
+  {
+   "id": "memory-card",
+   "board": "psychology",
+   "ebook": "profile",
+   "template": "list",
+   "type": "image",
+   "ltheme": "teal",
+   "still_video": true,
+   "date": "2026-12-08",
+   "time": "06:30",
+   "brand": "HEALTH MADE SIMPLE",
+   "headline": "Simple Habits That",
+   "pill": "Support Your Memory",
+   "items": [
+    "Stay social | regular time with friends is linked to slower memory decline.",
+    "Keep moving | a daily walk supports blood flow to the brain.",
+    "Protect your sleep | memories are sorted during deep sleep.",
+    "Keep learning | new skills challenge your brain.",
+    "Check your numbers | blood pressure and blood sugar affect the brain."
+   ],
+   "footer": "Small habits. [Brain care.]",
+   "note": "Educational only, not medical advice. Sources: National Institute on Aging, NIH.",
+   "title": "Does Coffee With a Friend Help Your Memory?",
+   "desc": "Regular social time is linked to slower memory decline in older adults. Puzzles help too, so keep both. Educational only, not medical advice.",
+   "alt": "List of 5 habits that support memory"
+  },
+  {
+   "id": "cold-card",
+   "board": "habits",
+   "ebook": "profile",
+   "template": "list",
+   "type": "image",
+   "ltheme": "pink",
+   "still_video": true,
+   "date": "2026-12-08",
+   "time": "07:00",
+   "brand": "HEALTH MADE SIMPLE",
+   "headline": "Why You Feel Cold",
+   "pill": "Even Indoors",
+   "items": [
+    "A slow thyroid | can make you feel cold all the time.",
+    "Low iron | anemia can leave you chilly.",
+    "Poor circulation | cold hands and feet are common.",
+    "Age | the body may hold heat less well over time.",
+    "Ask your doctor | if you are often cold and tired."
+   ],
+   "footer": "Not always age. [Ask why.]",
+   "note": "Educational only, not medical advice. Sources: Mayo Clinic, NIH.",
+   "title": "Always Cold When Others Are Comfortable? Possible Reasons",
+   "desc": "A slow thyroid, low iron or poor circulation can make you feel cold. A simple blood test can check. Ask your doctor if you are often cold and tired. Educational only, not medical advice.",
+   "alt": "List of 5 possible reasons you feel cold indoors"
+  }
+ ]
+}
