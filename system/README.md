@@ -1,0 +1,21 @@
+# Daily Health Guide pin system
+
+Engine for the Pinterest + Gumroad ebook workflow. Public on purpose: GitHub Pages serves the pin images and videos that Buffer and Pinterest download.
+Do not commit ebook manuscripts, customer data or anything private here.
+
+- Public files: https://abubakar1025.github.io/pin-assets/pins/<batch>/<id>.jpg|.mp4
+- Control sheet: see `config.json` -> `sheet.url`
+- Pinterest: daily_health_guide (8 boards in `config.json`)
+- Buffer: org + Pinterest channel IDs in `config.json`
+
+## Make pins
+```
+python3 system/pinmaker.py plans/<batch>.json --fb
+```
+Plan = `{"batch": "...", "pins": [ {id, board, ebook, template, type, date, time, kicker, headline, sub?, items?|myth+fact|fact, source?, cta?, title, desc, alt} ]}`
+Templates: tips (numbered), signs (checklist), myth (myth vs fact), fact (big stat, [brackets] = orange), teaser (ebook cover).
+Items use `main | small detail`. type `video` also renders a 1080x1920 MP4 (one frame per item).
+Output: `pins/<batch>/` (committed, public), `out/<batch>/contact.jpg` + `out/<batch>/facebook/` (not committed).
+
+## Ebook builder
+`system/ebook/build.py <chapters_dir> <out.pdf> [sample]` with `style.css` (markdown chapters -> designed PDF). Keep chapters outside this repo.

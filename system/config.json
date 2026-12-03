@@ -3,7 +3,18 @@
   "brand": "Daily Health Guide",
   "author": "by Abu Bakar",
   "timezone": "Asia/Karachi",
-  "slots_pkt": ["05:30", "06:15", "07:00", "07:45", "08:30", "20:30", "01:30", "03:30", "04:30", "09:15"],
+  "slots_pkt": [
+    "05:30",
+    "06:15",
+    "07:00",
+    "07:45",
+    "08:30",
+    "20:30",
+    "01:30",
+    "03:30",
+    "04:30",
+    "09:15"
+  ],
   "slot_note": "05:30-09:15 PKT = 7:30pm-11:15pm US Eastern (prime evening). 20:30/01:30/03:30/04:30 PKT = US morning/afternoon/evening fillers for >5 pins/day.",
   "buffer": {
     "organizationId": "6afb19b42078ad631415970a",
@@ -25,13 +36,58 @@
     }
   },
   "boards": {
-    "joint":      {"name": "Joint Pain Relief Tips",       "id": "1054053556478197666", "ebook": "stiffnomore"},
-    "sleep":      {"name": "Better Sleep Tips for Adults", "id": "1054053556478197667", "ebook": "profile"},
-    "stress":     {"name": "Stress Relief & Calm Mind",    "id": "1054053556478197668", "ebook": "profile"},
-    "gut":        {"name": "Gut Health Tips",              "id": "1054053556478197669", "ebook": "profile"},
-    "energy":     {"name": "Natural Energy Tips",          "id": "1054053556478197670", "ebook": "profile"},
-    "emotional":  {"name": "Emotional Eating Help",        "id": "1054053556478197671", "ebook": "profile"},
-    "habits":     {"name": "Healthy Habits After 40",      "id": "1054053556478197672", "ebook": "stiffnomore"},
-    "psychology": {"name": "Psychology Facts & Mindset",   "id": "1054053556478197673", "ebook": "profile"}
-  }
+    "joint": {
+      "name": "Joint Pain Relief Tips",
+      "id": "1054053556478197666",
+      "ebook": "stiffnomore"
+    },
+    "sleep": {
+      "name": "Better Sleep Tips for Adults",
+      "id": "1054053556478197667",
+      "ebook": "profile"
+    },
+    "stress": {
+      "name": "Stress Relief & Calm Mind",
+      "id": "1054053556478197668",
+      "ebook": "profile"
+    },
+    "gut": {
+      "name": "Gut Health Tips",
+      "id": "1054053556478197669",
+      "ebook": "profile"
+    },
+    "energy": {
+      "name": "Natural Energy Tips",
+      "id": "1054053556478197670",
+      "ebook": "profile"
+    },
+    "emotional": {
+      "name": "Emotional Eating Help",
+      "id": "1054053556478197671",
+      "ebook": "profile"
+    },
+    "habits": {
+      "name": "Healthy Habits After 40",
+      "id": "1054053556478197672",
+      "ebook": "stiffnomore"
+    },
+    "psychology": {
+      "name": "Psychology Facts & Mindset",
+      "id": "1054053556478197673",
+      "ebook": "profile"
+    }
+  },
+  "sheet": {
+    "id": "17S8AqrZkKwCJ4SSu-XFv9tOT9VulwQ1n0KVvS6m_EN0",
+    "url": "https://docs.google.com/spreadsheets/d/17S8AqrZkKwCJ4SSu-XFv9tOT9VulwQ1n0KVvS6m_EN0/edit",
+    "tabs": [
+      "How to Use",
+      "Pin Queue",
+      "Boards",
+      "Ebook Pipeline",
+      "Weekly Results",
+      "Ideas Inbox"
+    ]
+  },
+  "pins_per_day": 5
 }
