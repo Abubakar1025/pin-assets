@@ -1,0 +1,10 @@
+{"batch":"samples","pins":[
+{"id":"sample-list-navy","board":"habits","ebook":"profile","template":"list","type":"image","ltheme":"navy","date":"2026-12-08","time":"05:30",
+"headline":"Simple Habits for a","pill":"Longer, Healthier Life",
+"items":["Sleep and wake | at the same time every day.","Walk after meals | to help your blood sugar.","Eat mostly whole foods | with less processing.","Build strong legs | strength keeps you moving.","Lower stress on purpose | breathe, pause, rest.","Drink water | through the whole day.","Stay connected | with people who lift you up.","Lift something | twice a week to keep muscle.","Protect your sleep | more than your phone.","Get daylight | early in the morning.","Get regular check-ups | before problems appear."],
+"footer":"Small habits. [Long life.]","title":"t","desc":"d"},
+{"id":"sample-list-pink-side","board":"joint","ebook":"stiffnomore","template":"list","type":"image","ltheme":"pink","side_icon":"1f9b5","date":"2026-12-08","time":"06:15",
+"headline":"Daily Habits That","pill":"Help Stiff Knees","headline2":"After 40",
+"items":["Warm up | for 2 minutes before you move.","Walk daily | short, easy walks count.","Strengthen | your thigh muscles.","Wear | cushioned, supportive shoes.","Stretch | gently every morning.","Keep a healthy weight | to ease the load.","Rest | when pain is sharp, not dull.","Ask a doctor | if swelling lasts."],
+"footer":"Move smart. [Not less.]","note":"Educational only, not medical advice. Sources: CDC, Arthritis Foundation.","title":"t","desc":"d"}
+]}

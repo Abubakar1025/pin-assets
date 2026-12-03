@@ -23,3 +23,6 @@ Output: `pins/<batch>/` (committed, public), `out/<batch>/contact.jpg` + `out/<b
 ## Reels (v2)
 `bash system/setup.sh` once per session, then `python3 system/reelmaker.py plans/<batch>.json` renders every type=video pin: Kokoro voiceover (af_heart), kinetic captions, Twemoji graphics (CC-BY 4.0, Twitter/X), synthesized SFX + music. Upload as `<id>-reel.mp4` naming is optional; reelmaker writes `<id>.mp4`.
 Emoji graphics: Twemoji by Twitter, Inc and other contributors, CC-BY 4.0.
+
+## List template (viral numbered-list style)
+`template: "list"` (system/listmaker.py): white page, big headline, highlighted pill phrase with burst marks, heart divider, numbered circles + bar, colored lead phrase, optional mid pill ("== BECAUSE, =="), optional side illustration, bottom takeaway pill, brand line. Themes: navy, pink, green, purple, teal. Example plan: system/examples-list.json. Facebook copy 1080x1512.
