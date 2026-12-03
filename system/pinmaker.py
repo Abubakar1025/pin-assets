@@ -113,7 +113,7 @@ def page(p, w, h):
         raise SystemExit("unknown template " + t)
     return f'<div class="pg">{head(p)}{body}</div>{foot(p)}</div>'
 
-def render(pages_html, w, h, n_items, outs, sup=2):
+def render(pages_html, w, h, n_items, outs, sup=3, scale=1.5):
     doc = f"<html><head><meta charset=\"utf-8\"><style>{css(w, h, n_items)}</style></head><body>{''.join(pages_html)}</body></html>"
     tmp = tempfile.mkdtemp()
     open(f"{tmp}/a.html", "w").write(doc)
@@ -122,7 +122,7 @@ def render(pages_html, w, h, n_items, outs, sup=2):
     subprocess.run(["pdftoppm", "-r", str(96 * sup), "-png", f"{tmp}/a.pdf", f"{tmp}/p"], check=True)
     pngs = sorted(f for f in os.listdir(tmp) if f.startswith("p") and f.endswith(".png"))
     for f, out in zip(pngs, outs):
-        Image.open(f"{tmp}/{f}").convert("RGB").resize((w, h), Image.LANCZOS).save(out, quality=92)
+        Image.open(f"{tmp}/{f}").convert("RGB").resize((int(w * scale), int(h * scale)), Image.LANCZOS).save(out, quality=95, subsampling=0)
     shutil.rmtree(tmp)
 
 def video(p, out):
@@ -141,14 +141,14 @@ def video(p, out):
     hook = []
     for fr in frames:
         hook.append(page(fr, W, H))
-    render(hook, W, H, 1, imgs)
+    render(hook, W, H, 1, imgs, sup=2, scale=1.2)
     segs = []
     for i, img in enumerate(imgs):
         d = 2.2 if i == 0 else 2.8
         seg = f"{tmp}/s{i}.mp4"
-        fl = f"scale=1296:2304,zoompan=z='min(zoom+0.0007,1.06)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={int(d*30)}:s={W}x{H}:fps=30,format=yuv420p"
+        fl = f"scale=1296:2304:flags=lanczos,zoompan=z='min(zoom+0.0007,1.06)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={int(d*30)}:s={W}x{H}:fps=30,format=yuv420p"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", img, "-vf", fl, "-t", str(d), "-c:v", "libx264",
-                        "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", f"{tmp}/t.mp4"], check=True)
+                        "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", f"{tmp}/t.mp4"], check=True)
         os.rename(f"{tmp}/t.mp4", seg)
         segs.append(seg)
     open(f"{tmp}/l.txt", "w").write("".join(f"file '{s}'\n" for s in segs))
