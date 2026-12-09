@@ -1,0 +1,61 @@
+{
+ "batch": "2026-12-10",
+ "pins": [
+  {
+   "id": "habits-morning-list-v1",
+   "board": "habits",
+   "ebook": "profile",
+   "template": "list",
+   "type": "image",
+   "ltheme": "navy",
+   "side_icon": "2600",
+   "headline": "Morning Habits That Help You",
+   "pill": "Feel Better After 40",
+   "items": [
+    "Drink water | before your first coffee.",
+    "Open the curtains | and get daylight early.",
+    "Move for 10 minutes | a short walk or gentle stretch.",
+    "Eat protein | at breakfast to stay full.",
+    "Take 5 slow breaths | before you check your phone.",
+    "Plan your day | write your top 3 tasks.",
+    "Stand up straight | and roll your shoulders back.",
+    "Wake up at the same time | even on weekends."
+   ],
+   "footer": "Small mornings. [Big days.]",
+   "note": "Educational only, not medical advice. Sources: CDC, Harvard Health Publishing.",
+   "title": "8 Morning Habits That Help You Feel Better After 40",
+   "desc": "Simple morning habits for adults over 40: water first, early daylight, 10 minutes of movement, protein at breakfast, slow breathing and a steady wake-up time. Easy routine ideas to start your day right. Free health guides at the link.",
+   "alt": "Numbered list of 8 morning habits that help you feel better after 40",
+   "date": "2026-12-10",
+   "time": "07:05"
+  },
+  {
+   "id": "joint-friendly-foods-grid-v1",
+   "board": "joint",
+   "ebook": "stiffnomore",
+   "template": "grid",
+   "type": "image",
+   "gtheme": "forest",
+   "headline": "Foods That Are [Kind to Your Joints]",
+   "sub": "Easy adds for your grocery list",
+   "icon": "1f957",
+   "note": "Eat the rainbow!",
+   "items": [
+    "Fatty fish | salmon and sardines have omega-3s | 1f41f",
+    "Berries | packed with antioxidants | 1f353",
+    "Leafy greens | spinach, kale and more | 1f96c",
+    "Olive oil | a healthy fat for cooking | 1fad2",
+    "Nuts | a handful of walnuts or almonds | 1f95c",
+    "Beans | fiber and plant protein | 1fad8"
+   ],
+   "footer": "Feed your joints. [Move with ease.]",
+   "sticker": "Save this pin!",
+   "source": "Arthritis Foundation",
+   "title": "6 Joint-Friendly Foods to Add to Your Grocery List",
+   "desc": "Looking for joint-friendly foods? Fatty fish, berries, leafy greens, olive oil, nuts and beans are part of an eating style the Arthritis Foundation recommends. Easy grocery list ideas for achy joints after 40. Free joint guide at the link.",
+   "alt": "Infographic of 6 joint-friendly foods: fatty fish, berries, leafy greens, olive oil, nuts and beans",
+   "date": "2026-12-10",
+   "time": "08:20"
+  }
+ ]
+}

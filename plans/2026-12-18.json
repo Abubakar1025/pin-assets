@@ -1,0 +1,82 @@
+{
+ "batch": "2026-12-18",
+ "pins": [
+  {
+   "id": "joint-desk-moves-reel-v1",
+   "board": "joint",
+   "ebook": "stiffnomore",
+   "kicker": "5 desk-friendly moves",
+   "headline": "Stiff From Sitting All Day?",
+   "sub": "Try these gentle moves at your desk",
+   "items": [
+    "Shoulder rolls | 10 slow circles back",
+    "Seated knee lifts | 10 per leg",
+    "Ankle circles | 10 each way",
+    "Neck tilts | hold 10 seconds each side",
+    "Stand and walk | 2 minutes every half hour"
+   ],
+   "icons": [
+    "1fa91",
+    "1f646",
+    "1f9b5",
+    "1f9b6",
+    "1f9d1",
+    "1f6b6"
+   ],
+   "source": "Arthritis Foundation",
+   "title": "Stiff From Sitting All Day? 5 Gentle Desk Moves",
+   "desc": "Sitting for hours makes joints stiff. Try shoulder rolls, seated knee lifts, ankle circles, neck tilts and a 2-minute walk every half hour. Gentle moves for adults over 40. Stop if anything hurts. Free joint guide at the link.",
+   "alt": "Video pin with 5 gentle desk moves for stiff joints",
+   "template": "tips",
+   "type": "video",
+   "date": "2026-12-18",
+   "time": "06:05"
+  },
+  {
+   "id": "stress-calm-5min-grid-v1",
+   "board": "stress",
+   "ebook": "profile",
+   "template": "grid",
+   "type": "image",
+   "gtheme": "forest",
+   "headline": "Quick Ways to [Calm Stress] in 5 Minutes",
+   "sub": "When you need it right now",
+   "icon": "1f9d8",
+   "note": "Pause. Breathe.",
+   "items": [
+    "Box breathing | in 4, hold 4, out 4, hold 4 | 1f32c",
+    "Step outside | fresh air and daylight | 1f333",
+    "Drink cold water | slowly, sip by sip | 1f4a7",
+    "Stretch your shoulders | release the tension | 1f646",
+    "Listen to a song | one you love | 1f3b5",
+    "Name 5 things you see | bring your mind back | 1f440"
+   ],
+   "footer": "Five minutes. [A calmer you.]",
+   "sticker": "Save this pin!",
+   "source": "Cleveland Clinic",
+   "title": "6 Quick Ways to Calm Stress in 5 Minutes",
+   "desc": "Stressed right now? Try box breathing, stepping outside, sipping cold water, a shoulder stretch, a favorite song or naming 5 things you see. Quick stress relief for busy days. Free guides at the link.",
+   "alt": "Infographic of 6 quick ways to calm stress in 5 minutes",
+   "date": "2026-12-18",
+   "time": "07:05"
+  },
+  {
+   "id": "habits-muscle-age-myth-v1",
+   "board": "habits",
+   "ebook": "profile",
+   "template": "myth",
+   "type": "image",
+   "theme": "teal",
+   "kicker": "Healthy aging myth",
+   "headline": "Is It Too Late to Build Muscle After 50?",
+   "myth": "It's too late to build muscle after 50.",
+   "fact": "Strength training can build muscle and strength at any age, even in your 70s and beyond.",
+   "source": "National Institute on Aging",
+   "title": "Is It Too Late to Build Muscle After 50? (Myth vs Fact)",
+   "desc": "It's never too late. The National Institute on Aging says strength training can build muscle and strength at any age. Start light, go slow and check with your doctor. Healthy habits after 40. Free guides at the link.",
+   "alt": "Myth vs fact pin about building muscle after 50",
+   "date": "2026-12-18",
+   "time": "08:20"
+  }
+ ]
+}

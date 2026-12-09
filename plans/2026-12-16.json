@@ -1,0 +1,50 @@
+{
+ "batch": "2026-12-16",
+ "pins": [
+  {
+   "id": "habits-sharper-memory-grid-v1",
+   "board": "habits",
+   "ebook": "profile",
+   "template": "grid",
+   "type": "image",
+   "gtheme": "charcoal",
+   "headline": "Daily Habits for a [Sharper Memory]",
+   "sub": "Good for your brain at any age",
+   "icon": "1f9e0",
+   "note": "Keep learning!",
+   "items": [
+    "Move your body | exercise boosts blood flow to the brain | 1f3c3",
+    "Sleep well | your brain sorts memories at night | 1f634",
+    "Learn something new | a skill, language or hobby | 1f4da",
+    "Stay social | talk with friends and family | 1f465",
+    "Eat brain-friendly food | leafy greens, fish, berries | 1f966",
+    "Manage blood pressure | get it checked regularly | 1fa7a"
+   ],
+   "footer": "Train your brain. [Every day.]",
+   "sticker": "Save this pin!",
+   "source": "National Institute on Aging",
+   "title": "6 Daily Habits for a Sharper Memory at Any Age",
+   "desc": "Keep your brain sharp with daily habits: exercise, good sleep, learning new things, staying social, brain-friendly foods and checking your blood pressure. Healthy aging tips from the National Institute on Aging. Free guides at the link.",
+   "alt": "Infographic of 6 daily habits for a sharper memory",
+   "date": "2026-12-16",
+   "time": "07:05"
+  },
+  {
+   "id": "sleep-cool-room-fact-v1",
+   "board": "sleep",
+   "ebook": "profile",
+   "template": "fact",
+   "type": "image",
+   "theme": "navy",
+   "kicker": "Sleep fact",
+   "headline": "The Bedroom Setup for Better Sleep",
+   "fact": "A [cool, dark and quiet] bedroom helps your body fall asleep faster and [stay asleep] longer.",
+   "source": "CDC, Sleep Foundation",
+   "title": "The Simple Bedroom Setup for Better Sleep",
+   "desc": "Your bedroom matters: keeping it cool, dark and quiet helps you fall asleep and stay asleep. Try blackout curtains and a cooler room tonight. Better sleep tips for adults over 40. Free health guides at the link.",
+   "alt": "Sleep fact pin about a cool, dark and quiet bedroom",
+   "date": "2026-12-16",
+   "time": "08:20"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "batch": "2026-12-21",
+ "pins": [
+  {
+   "id": "gut-happy-habits-reel-v1",
+   "board": "gut",
+   "kicker": "5 gut habits",
+   "headline": "Want a Happier Gut?",
+   "sub": "Start with these simple habits",
+   "items": [
+    "Eat more fiber | beans, oats, fruit and veggies",
+    "Add fermented foods | yogurt, kefir, sauerkraut",
+    "Drink enough water | all through the day",
+    "Eat slowly | and chew well",
+    "Move every day | it helps digestion"
+   ],
+   "icons": [
+    "1f966",
+    "1f96c",
+    "1f95b",
+    "1f4a7",
+    "1f37d",
+    "1f6b6"
+   ],
+   "source": "Mayo Clinic, Harvard Health Publishing",
+   "title": "Want a Happier Gut? 5 Simple Daily Habits",
+   "desc": "Support your gut health with more fiber, fermented foods like yogurt and kefir, enough water, eating slowly and daily movement. Simple gut health habits for adults over 40. Free health guides at the link.",
+   "alt": "Video pin with 5 simple habits for a happier gut",
+   "ebook": "profile",
+   "template": "tips",
+   "type": "video",
+   "date": "2026-12-21",
+   "time": "06:05"
+  },
+  {
+   "id": "emotional-stop-eating-list-v1",
+   "board": "emotional",
+   "ebook": "profile",
+   "template": "list",
+   "type": "image",
+   "ltheme": "pink",
+   "side_icon": "1f36a",
+   "headline": "Ways to Stop",
+   "pill": "Emotional Eating",
+   "items": [
+    "Pause for 5 minutes | before you grab a snack.",
+    "Ask yourself | if you are hungry or upset.",
+    "Keep a food and mood diary | to spot triggers.",
+    "Take a walk | when stress hits.",
+    "Call a friend | instead of opening the fridge.",
+    "Don't skip meals | real hunger makes it harder.",
+    "Be kind to yourself | one slip is not failure."
+   ],
+   "footer": "Pause. [Then choose.]",
+   "note": "Educational only, not medical advice. Sources: Mayo Clinic.",
+   "title": "7 Ways to Stop Emotional Eating",
+   "desc": "Emotional eating is common. Try pausing for 5 minutes, asking if you're hungry or upset, keeping a food and mood diary, walking when stressed and not skipping meals. Emotional eating help. Free guides at the link.",
+   "alt": "Numbered list of 7 ways to stop emotional eating",
+   "date": "2026-12-21",
+   "time": "07:05"
+  },
+  {
+   "id": "habits-heart-healthy-tips-v1",
+   "board": "habits",
+   "ebook": "profile",
+   "template": "tips",
+   "type": "image",
+   "theme": "plum",
+   "kicker": "Heart health",
+   "headline": "5 Heart-Healthy Habits After 40",
+   "sub": "Simple steps that add up",
+   "items": [
+    "Move 150 minutes a week | brisk walking counts",
+    "Eat more plants | vegetables, fruit, whole grains",
+    "Cut back on salt | check food labels",
+    "Don't smoke | and avoid secondhand smoke",
+    "Know your numbers | blood pressure and cholesterol"
+   ],
+   "source": "American Heart Association",
+   "title": "5 Habits to Keep Your Heart Healthy After 40",
+   "desc": "Protect your heart after 40: move 150 minutes a week, eat more plants, cut back on salt, don't smoke and know your blood pressure and cholesterol numbers. Tips based on the American Heart Association. Free guides at the link.",
+   "alt": "Pin listing 5 heart-healthy habits after 40",
+   "date": "2026-12-21",
+   "time": "08:20"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "batch": "2026-12-14",
+ "pins": [
+  {
+   "id": "gut-add-fiber-tips-v1",
+   "board": "gut",
+   "ebook": "profile",
+   "template": "tips",
+   "type": "image",
+   "theme": "sage",
+   "kicker": "Gut health",
+   "headline": "5 Easy Ways to Eat More Fiber",
+   "sub": "Your gut will thank you",
+   "items": [
+    "Choose whole grains | oats, brown rice, whole wheat",
+    "Add beans or lentils | to soups and salads",
+    "Eat the skin | on apples, pears and potatoes",
+    "Snack on nuts and seeds | a small handful",
+    "Go slow and drink water | add fiber little by little"
+   ],
+   "source": "Mayo Clinic",
+   "title": "5 Easy Ways to Eat More Fiber for Better Gut Health",
+   "desc": "Most adults don't get enough fiber. Try whole grains, beans and lentils, fruit and veggie skins, nuts and seeds, and add it slowly with plenty of water. Simple gut health tips. Free health guides at the link.",
+   "alt": "Pin listing 5 easy ways to eat more fiber",
+   "date": "2026-12-14",
+   "time": "07:05"
+  },
+  {
+   "id": "psych-calm-anxious-grid-v1",
+   "board": "psychology",
+   "ebook": "profile",
+   "template": "grid",
+   "type": "image",
+   "gtheme": "plum",
+   "headline": "Small Habits That [Calm an Anxious Mind]",
+   "sub": "Try one today",
+   "icon": "1f33f",
+   "note": "One small step!",
+   "items": [
+    "Slow breathing | breathe out longer than in | 1f32c",
+    "Daily walks | movement eases tension | 1f6b6",
+    "Less caffeine | it can make you jittery | 2615",
+    "Write it down | get worries out of your head | 1f4dd",
+    "Talk to someone | you don't have to carry it alone | 1f4ac",
+    "Regular sleep | a tired brain worries more | 1f319"
+   ],
+   "footer": "Calm is a habit. [Practice it.]",
+   "sticker": "Save this pin!",
+   "source": "NIMH, Mayo Clinic",
+   "title": "6 Small Habits That Help Calm an Anxious Mind",
+   "desc": "Simple habits for a calmer mind: slow breathing, daily walks, less caffeine, writing worries down, talking to someone and regular sleep. Psychology-backed tips for everyday stress. Talk to a doctor if anxiety lasts. Free guides at the link.",
+   "alt": "Infographic of 6 small habits that help calm an anxious mind",
+   "date": "2026-12-14",
+   "time": "08:20"
+  }
+ ]
+}

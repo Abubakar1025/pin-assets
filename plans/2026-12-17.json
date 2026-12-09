@@ -1,0 +1,86 @@
+{
+ "batch": "2026-12-17",
+ "pins": [
+  {
+   "id": "sleep-before-bed-reel-v1",
+   "board": "sleep",
+   "kicker": "5 bedtime habits",
+   "headline": "Can't Sleep Well?",
+   "sub": "Do these 5 things before bed",
+   "items": [
+    "Dim the lights | one hour before bed",
+    "Put your phone away | blue light can delay sleep",
+    "Take a warm shower | then let your body cool down",
+    "Write tomorrow's to-do list | get it out of your head",
+    "Keep the room cool | dark and quiet too"
+   ],
+   "icons": [
+    "1f634",
+    "1f4a1",
+    "1f4f1",
+    "1f6bf",
+    "1f4dd",
+    "1f321"
+   ],
+   "source": "CDC, Sleep Foundation",
+   "title": "Can't Sleep Well? 5 Things to Do Before Bed",
+   "desc": "Trouble sleeping? Dim the lights, put your phone away, take a warm shower, write tomorrow's to-do list and keep your room cool. A simple bedtime routine for adults over 40. Free health guides at the link.",
+   "alt": "Video pin with 5 things to do before bed for better sleep",
+   "ebook": "profile",
+   "template": "tips",
+   "type": "video",
+   "date": "2026-12-17",
+   "time": "06:05"
+  },
+  {
+   "id": "joint-morning-stiffness-tips-v1",
+   "board": "joint",
+   "ebook": "stiffnomore",
+   "template": "tips",
+   "type": "image",
+   "theme": "sage",
+   "kicker": "Joint care",
+   "headline": "5 Ways to Ease Morning Stiffness",
+   "sub": "Start your day moving easier",
+   "items": [
+    "Stretch gently in bed | before you stand up",
+    "Take a warm shower | heat helps loosen joints",
+    "Move a little first | a slow walk around the house",
+    "Stay hydrated | drink water when you wake up",
+    "Keep moving all day | sitting still makes stiffness worse"
+   ],
+   "source": "Arthritis Foundation",
+   "title": "5 Ways to Ease Morning Joint Stiffness",
+   "desc": "Waking up stiff? Gentle stretches in bed, a warm shower, slow movement, water and staying active through the day can help. Joint care tips for adults over 40. Check with your doctor if stiffness lasts. Free joint guide at the link.",
+   "alt": "Pin listing 5 ways to ease morning joint stiffness",
+   "date": "2026-12-17",
+   "time": "07:05"
+  },
+  {
+   "id": "psych-emotionally-strong-list-v1",
+   "board": "psychology",
+   "ebook": "profile",
+   "template": "list",
+   "type": "image",
+   "ltheme": "teal",
+   "headline": "Things Emotionally",
+   "pill": "Strong People Do",
+   "items": [
+    "They name their feelings | instead of hiding them.",
+    "They set boundaries | and say no kindly.",
+    "They ask for help | when they need it.",
+    "They let go | of what they can't control.",
+    "They learn from mistakes | without beating themselves up.",
+    "They rest | without feeling guilty.",
+    "They celebrate | other people's wins."
+   ],
+   "footer": "Strong doesn't mean [silent.]",
+   "note": "Educational only. Source: American Psychological Association.",
+   "title": "7 Things Emotionally Strong People Do Every Day",
+   "desc": "Emotional strength is a skill: name your feelings, set kind boundaries, ask for help, let go of what you can't control and rest without guilt. Psychology facts for everyday life. Free guides at the link.",
+   "alt": "Numbered list of 7 things emotionally strong people do",
+   "date": "2026-12-17",
+   "time": "08:20"
+  }
+ ]
+}

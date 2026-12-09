@@ -1,0 +1,81 @@
+{
+ "batch": "2026-12-20",
+ "pins": [
+  {
+   "id": "energy-morning-reel-v1",
+   "board": "energy",
+   "kicker": "5 morning habits",
+   "headline": "Tired Every Morning?",
+   "sub": "These habits boost natural energy",
+   "items": [
+    "Drink water first | before coffee",
+    "Get morning daylight | 10 minutes outside",
+    "Move your body | a short walk or stretch",
+    "Eat protein at breakfast | eggs, yogurt or nuts",
+    "Wake up at the same time | every day"
+   ],
+   "icons": [
+    "26a1",
+    "1f4a7",
+    "2600",
+    "1f6b6",
+    "1f95a",
+    "23f0"
+   ],
+   "source": "Harvard Health Publishing",
+   "title": "Tired Every Morning? 5 Habits for Natural Energy",
+   "desc": "Wake up tired? Drink water first, get morning daylight, move your body, eat protein at breakfast and wake at the same time every day. Natural energy habits for adults over 40. Free health guides at the link.",
+   "alt": "Video pin with 5 morning habits for natural energy",
+   "ebook": "profile",
+   "template": "tips",
+   "type": "video",
+   "date": "2026-12-20",
+   "time": "06:05"
+  },
+  {
+   "id": "joint-back-habits-grid-v1",
+   "board": "joint",
+   "ebook": "stiffnomore",
+   "template": "grid",
+   "type": "image",
+   "gtheme": "navy",
+   "headline": "Habits That Help [Your Back] Feel Better",
+   "sub": "Simple changes, every day",
+   "icon": "1f9cd",
+   "note": "Stand tall!",
+   "items": [
+    "Sit with support | use a cushion behind your lower back | 1fa91",
+    "Take walking breaks | every 30 to 60 minutes | 1f6b6",
+    "Strengthen your core | gentle exercises help | 1f4aa",
+    "Lift with your legs | bend your knees, not your back | 1f4e6",
+    "Sleep on a good mattress | supportive, not too soft | 1f6cf",
+    "Stay active | movement helps more than bed rest | 1f3ca"
+   ],
+   "footer": "Care for your back. [It carries you.]",
+   "sticker": "Save this pin!",
+   "source": "Mayo Clinic, NIH",
+   "title": "6 Everyday Habits That Help Your Back Feel Better",
+   "desc": "Back stiffness after 40? Sit with support, take walking breaks, strengthen your core, lift with your legs, sleep on a supportive mattress and stay active. Back care tips. See a doctor for severe or lasting pain. Free joint guide at the link.",
+   "alt": "Infographic of 6 everyday habits that help your back feel better",
+   "date": "2026-12-20",
+   "time": "07:05"
+  },
+  {
+   "id": "psych-nature-fact-v1",
+   "board": "psychology",
+   "ebook": "profile",
+   "template": "fact",
+   "type": "image",
+   "theme": "sage",
+   "kicker": "Psychology fact",
+   "headline": "Why a Walk Outside Feels So Good",
+   "fact": "Spending time in [nature] is linked to [lower stress] and a better mood.",
+   "source": "American Psychological Association",
+   "title": "Why a Walk Outside Feels So Good (Nature and Stress)",
+   "desc": "Spending time in nature is linked to lower stress and better mood, according to the American Psychological Association. Even a short walk in a park counts. Psychology facts for everyday life. Free guides at the link.",
+   "alt": "Psychology fact pin about nature, stress and mood",
+   "date": "2026-12-20",
+   "time": "08:20"
+  }
+ ]
+}

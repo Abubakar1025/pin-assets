@@ -1,0 +1,51 @@
+{
+ "batch": "2026-12-15",
+ "pins": [
+  {
+   "id": "sleep-bedtime-habits-list-v1",
+   "board": "sleep",
+   "ebook": "profile",
+   "template": "list",
+   "type": "image",
+   "ltheme": "purple",
+   "side_icon": "1f319",
+   "headline": "Bedtime Habits for",
+   "pill": "Deeper Sleep",
+   "items": [
+    "Go to bed | at the same time every night.",
+    "Dim the lights | an hour before bed.",
+    "Put your phone away | or out of the room.",
+    "Keep your room | cool, dark and quiet.",
+    "Avoid big meals | late at night.",
+    "Skip caffeine | after early afternoon.",
+    "Read or stretch | to wind down.",
+    "Get out of bed | if you can't sleep after 20 minutes."
+   ],
+   "footer": "Wind down. [Sleep deep.]",
+   "note": "Educational only, not medical advice. Sources: CDC, National Institute on Aging.",
+   "title": "8 Bedtime Habits for Deeper Sleep",
+   "desc": "Want deeper sleep? Keep a steady bedtime, dim the lights, put your phone away, keep your room cool and dark, and skip late caffeine. Simple bedtime routine for adults over 40. Free health guides at the link.",
+   "alt": "Numbered list of 8 bedtime habits for deeper sleep",
+   "date": "2026-12-15",
+   "time": "07:05"
+  },
+  {
+   "id": "joint-exercise-myth-v1",
+   "board": "joint",
+   "ebook": "stiffnomore",
+   "template": "myth",
+   "type": "image",
+   "theme": "sage",
+   "kicker": "Joint myth",
+   "headline": "Should You Rest Achy Joints All the Time?",
+   "myth": "Exercise wears out achy joints, so it's best to rest.",
+   "fact": "Regular low-impact activity like walking or swimming can ease pain and stiffness and help keep joints moving.",
+   "source": "CDC, Arthritis Foundation",
+   "title": "Should You Rest Achy Joints? (Joint Pain Myth vs Fact)",
+   "desc": "Many people think exercise wears out achy joints. In fact, regular low-impact activity like walking or swimming can ease pain and stiffness, according to the CDC. Joint care for adults over 40. Free joint guide at the link.",
+   "alt": "Myth vs fact pin about exercise and achy joints",
+   "date": "2026-12-15",
+   "time": "08:20"
+  }
+ ]
+}

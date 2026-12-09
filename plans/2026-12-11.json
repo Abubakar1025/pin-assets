@@ -1,0 +1,50 @@
+{
+ "batch": "2026-12-11",
+ "pins": [
+  {
+   "id": "sleep-older-adults-myth-v1",
+   "board": "sleep",
+   "ebook": "profile",
+   "template": "myth",
+   "type": "image",
+   "theme": "navy",
+   "kicker": "Sleep myth",
+   "headline": "Do You Need Less Sleep as You Get Older?",
+   "myth": "Older adults need much less sleep than younger adults.",
+   "fact": "Older adults need about the same amount of sleep as younger adults: 7 to 9 hours a night.",
+   "source": "National Institute on Aging",
+   "title": "Do You Need Less Sleep as You Get Older? (Sleep Myth vs Fact)",
+   "desc": "A common sleep myth: older adults need less sleep. The National Institute on Aging says older adults need about the same as younger adults, 7 to 9 hours a night. Better sleep tips for adults over 40. Free health guides at the link.",
+   "alt": "Myth vs fact pin about how much sleep older adults need",
+   "date": "2026-12-11",
+   "time": "07:05"
+  },
+  {
+   "id": "psych-mental-exhaustion-list-v1",
+   "board": "psychology",
+   "ebook": "profile",
+   "template": "list",
+   "type": "image",
+   "ltheme": "pink",
+   "side_icon": "1f9e0",
+   "headline": "Signs You're",
+   "pill": "Mentally Exhausted",
+   "items": [
+    "You feel tired | even after a full night of sleep.",
+    "Small tasks | feel like huge mountains.",
+    "You get irritated | over little things.",
+    "You can't focus | and keep rereading the same line.",
+    "You lose interest | in things you used to enjoy.",
+    "Your sleep changes | too much or too little.",
+    "You want to be alone | more than usual."
+   ],
+   "footer": "Rest is not lazy. [It's needed.]",
+   "note": "Educational only, not medical advice. Sources: Cleveland Clinic. Talk to a doctor if this lasts.",
+   "title": "7 Signs You're Mentally Exhausted (Not Just Tired)",
+   "desc": "Mental exhaustion can look like constant tiredness, irritability, trouble focusing and losing interest in things you enjoy. Learn the signs and give yourself real rest. Talk to a doctor if it lasts. Psychology facts and free guides at the link.",
+   "alt": "Numbered list of 7 signs of mental exhaustion",
+   "date": "2026-12-11",
+   "time": "08:20"
+  }
+ ]
+}

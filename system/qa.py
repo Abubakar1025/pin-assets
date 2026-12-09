@@ -13,7 +13,7 @@ BANNED = [r"\bcures?\b", r"\breverse[sd]?\b", r"\bunclog", r"\brebuild", r"\bdet
           r"\bmelts? (belly )?fat", r"\bheals?\b", r"\bkills? (cancer|virus)", r"\bdoctors hate", r"\bnever get sick"]
 ALLOW = set("""gumroad pinterest utm abu bakar kefir omega curcumin bromelain capsaicin melatonin hippocampus cdc nih
 harvard mayo fiber cushioned overthinking pkt twemoji grams carb carbs snack snacks scrolling kettle dopamine cortisol
-infographic ebook ebooks probiotic probiotics prebiotic prebiotics multivitamin multivitamins b12 d3 hydrated hydration lally ok vs am pm
+infographic ebook ebooks probiotic probiotics prebiotic prebiotics multivitamin multivitamins b12 d3 hydrated hydration lally ok vs am pm journaling tv
 """.split())
 
 def words(t):

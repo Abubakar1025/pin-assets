@@ -1,0 +1,89 @@
+{
+ "batch": "2026-12-19",
+ "pins": [
+  {
+   "id": "psych-mental-break-reel-v1",
+   "board": "psychology",
+   "template": "signs",
+   "kicker": "Mind check",
+   "headline": "Signs You Need a Mental Break",
+   "sub": "How many sound like you?",
+   "items": [
+    "You feel tired all the time | even after sleep",
+    "Small things annoy you | more than usual",
+    "You can't focus | your mind keeps drifting",
+    "You stop enjoying hobbies | nothing feels fun",
+    "You feel numb | or on edge"
+   ],
+   "icons": [
+    "1f9e0",
+    "1f634",
+    "1f620",
+    "1f635",
+    "1f3a8",
+    "1f610"
+   ],
+   "source": "Cleveland Clinic",
+   "title": "5 Signs You Need a Mental Break",
+   "desc": "Always tired, easily annoyed, can't focus, losing interest in hobbies or feeling numb? These can be signs you need a mental break. Rest is not lazy. Talk to a doctor if it lasts. Psychology facts and free guides at the link.",
+   "alt": "Video pin with 5 signs you need a mental break",
+   "ebook": "profile",
+   "type": "video",
+   "date": "2026-12-19",
+   "time": "06:05"
+  },
+  {
+   "id": "habits-eating-swaps-list-v1",
+   "board": "habits",
+   "ebook": "profile",
+   "template": "list",
+   "type": "image",
+   "ltheme": "navy",
+   "side_icon": "1f957",
+   "headline": "Simple Swaps for",
+   "pill": "Healthier Eating",
+   "items": [
+    "Soda | swap for sparkling water with lemon.",
+    "White bread | swap for whole grain.",
+    "Chips | swap for a handful of nuts.",
+    "Sugary cereal | swap for oatmeal with fruit.",
+    "Fried food | swap for baked or grilled.",
+    "Creamy dressing | swap for olive oil and vinegar.",
+    "Candy | swap for berries or dark chocolate.",
+    "Big portions | swap for a smaller plate."
+   ],
+   "footer": "Small swaps. [Big results.]",
+   "note": "Educational only, not medical advice. Sources: Harvard T.H. Chan School of Public Health.",
+   "title": "8 Simple Food Swaps for Healthier Eating After 40",
+   "desc": "Eat healthier without dieting: swap soda for sparkling water, white bread for whole grain, chips for nuts and fried food for baked or grilled. Easy healthy eating swaps for adults over 40. Free guides at the link.",
+   "alt": "Numbered list of 8 simple food swaps for healthier eating",
+   "date": "2026-12-19",
+   "time": "07:05"
+  },
+  {
+   "id": "sleep-not-enough-signs-v1",
+   "board": "sleep",
+   "ebook": "profile",
+   "template": "signs",
+   "type": "image",
+   "theme": "navy",
+   "kicker": "Sleep check",
+   "headline": "Signs You're Not Getting Enough Sleep",
+   "sub": "How many sound like you?",
+   "items": [
+    "You need an alarm every day | and hit snooze a lot",
+    "You crave sugar and snacks | lack of sleep raises hunger",
+    "You feel moody or short-tempered",
+    "You forget small things | names, keys, plans",
+    "You doze off | while reading or watching TV",
+    "You catch colds often"
+   ],
+   "source": "Sleep Foundation, CDC",
+   "title": "6 Signs You're Not Getting Enough Sleep",
+   "desc": "Hitting snooze, sugar cravings, moodiness, forgetfulness, dozing off and catching colds often can all be signs you need more sleep. Most adults need 7 or more hours. Sleep tips for adults over 40. Free guides at the link.",
+   "alt": "Checklist pin of 6 signs you're not getting enough sleep",
+   "date": "2026-12-19",
+   "time": "08:20"
+  }
+ ]
+}

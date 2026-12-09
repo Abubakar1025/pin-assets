@@ -1,0 +1,49 @@
+{
+ "batch": "2026-12-13",
+ "pins": [
+  {
+   "id": "psych-gratitude-fact-v1",
+   "board": "psychology",
+   "ebook": "profile",
+   "template": "fact",
+   "type": "image",
+   "theme": "plum",
+   "kicker": "Psychology fact",
+   "headline": "A 2-Minute Habit for a Better Mood",
+   "fact": "Writing down [a few things you're grateful for] is linked to a [better mood] and more optimism.",
+   "source": "Harvard Health Publishing",
+   "title": "A 2-Minute Gratitude Habit Linked to a Better Mood",
+   "desc": "Gratitude journaling is simple: write down a few things you're thankful for. Research is linked to better mood and more optimism. A small psychology habit to try tonight. Free health guides at the link.",
+   "alt": "Psychology fact pin about gratitude journaling and mood",
+   "date": "2026-12-13",
+   "time": "07:05"
+  },
+  {
+   "id": "joint-protect-daily-list-v1",
+   "board": "joint",
+   "ebook": "stiffnomore",
+   "template": "list",
+   "type": "image",
+   "ltheme": "green",
+   "headline": "Simple Ways to Protect",
+   "pill": "Your Joints Every Day",
+   "items": [
+    "Change positions | every 30 minutes.",
+    "Lift with your legs | not your back.",
+    "Use both hands | to carry heavy things.",
+    "Stay active | with low-impact movement.",
+    "Keep a healthy weight | to ease the load.",
+    "Wear supportive shoes | every day.",
+    "Warm up | before exercise.",
+    "Listen to pain | and rest when it's sharp."
+   ],
+   "footer": "Protect them. [Every day.]",
+   "note": "Educational only, not medical advice. Sources: Arthritis Foundation, CDC.",
+   "title": "8 Simple Ways to Protect Your Joints Every Day",
+   "desc": "Protect your knees, hips and back with simple daily habits: change positions often, lift with your legs, stay active, keep a healthy weight and wear supportive shoes. Joint care tips for adults over 40. Free joint guide at the link.",
+   "alt": "Numbered list of 8 simple ways to protect your joints every day",
+   "date": "2026-12-13",
+   "time": "08:20"
+  }
+ ]
+}

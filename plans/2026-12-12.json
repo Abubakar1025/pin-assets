@@ -1,0 +1,57 @@
+{
+ "batch": "2026-12-12",
+ "pins": [
+  {
+   "id": "sleep-habits-ruin-grid-v1",
+   "board": "sleep",
+   "ebook": "profile",
+   "template": "grid",
+   "type": "image",
+   "gtheme": "navy",
+   "headline": "Habits That [Ruin Your Sleep]",
+   "sub": "And what to do instead",
+   "icon": "1f634",
+   "note": "Sleep is a skill!",
+   "items": [
+    "Late caffeine | stop by early afternoon | 2615",
+    "Screens in bed | put the phone away 1 hour before | 1f4f1",
+    "Big late dinners | eat 2 to 3 hours before bed | 1f37d",
+    "Napping too long | keep naps under 30 minutes | 1f6cb",
+    "Alcohol at night | it breaks up deep sleep | 1f377",
+    "A warm bedroom | keep it cool and dark | 1f321"
+   ],
+   "footer": "Better habits. [Better sleep.]",
+   "sticker": "Save this pin!",
+   "source": "CDC, Sleep Foundation",
+   "title": "6 Habits That Ruin Your Sleep (And What to Do Instead)",
+   "desc": "Can't sleep well? Late caffeine, screens in bed, big late dinners, long naps, alcohol and a warm bedroom can all hurt your sleep. Simple swaps for deeper rest. Better sleep tips for adults over 40. Free health guides at the link.",
+   "alt": "Infographic of 6 habits that ruin sleep and what to do instead",
+   "date": "2026-12-12",
+   "time": "07:05"
+  },
+  {
+   "id": "energy-afternoon-slump-tips-v1",
+   "board": "energy",
+   "ebook": "profile",
+   "template": "tips",
+   "type": "image",
+   "theme": "teal",
+   "kicker": "Natural energy",
+   "headline": "5 Ways to Beat the Afternoon Slump",
+   "sub": "No extra coffee needed",
+   "items": [
+    "Take a 10-minute walk | fresh air and movement wake you up",
+    "Drink a glass of water | mild dehydration can make you tired",
+    "Eat a balanced lunch | protein and fiber, not just carbs",
+    "Get some daylight | sit near a window or step outside",
+    "Stretch at your desk | roll your neck and shoulders"
+   ],
+   "source": "Harvard Health Publishing",
+   "title": "5 Simple Ways to Beat the Afternoon Slump Without Coffee",
+   "desc": "Feeling tired after lunch? Try a 10-minute walk, a glass of water, a balanced lunch, daylight and a quick desk stretch. Natural energy tips for busy adults over 40. Free health guides at the link.",
+   "alt": "Pin listing 5 simple ways to beat the afternoon energy slump",
+   "date": "2026-12-12",
+   "time": "08:20"
+  }
+ ]
+}
