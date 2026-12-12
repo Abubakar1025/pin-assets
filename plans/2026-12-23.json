@@ -1,0 +1,84 @@
+{
+ "batch": "2026-12-23",
+ "pins": [
+  {
+   "id": "joint-cold-weather-reel-v1",
+   "board": "joint",
+   "ebook": "stiffnomore",
+   "kicker": "Cold weather joints",
+   "headline": "Do Your Joints Ache When It's Cold?",
+   "sub": "5 ways to ease winter stiffness",
+   "items": [
+    "Dress in warm layers | keep knees and hands covered",
+    "Keep moving indoors | walk around the house",
+    "Warm up first | a warm shower loosens joints",
+    "Drink enough water | even when it's cold",
+    "Try gentle stretching | morning and evening"
+   ],
+   "icons": [
+    "2744",
+    "1f9e3",
+    "1f6b6",
+    "1f6bf",
+    "1f4a7",
+    "1f646"
+   ],
+   "source": "Arthritis Foundation",
+   "title": "Do Your Joints Ache When It's Cold? 5 Ways to Ease Winter Stiffness",
+   "desc": "Many people feel stiffer in cold weather. Dress in warm layers, keep moving indoors, warm up with a shower, drink enough water and stretch gently. Joint care tips for adults over 40. Joint relief guide at the link.",
+   "alt": "Video pin with 5 ways to ease joint stiffness in cold weather",
+   "template": "tips",
+   "type": "video",
+   "date": "2026-12-23",
+   "time": "06:05",
+   "vo_close": "Save this pin for cold mornings, and find my joint relief guide at the link.",
+   "cta_line": "Joint relief guide at the link"
+  },
+  {
+   "id": "joint-warmup-moves-grid-v1",
+   "board": "joint",
+   "ebook": "stiffnomore",
+   "template": "grid",
+   "type": "image",
+   "gtheme": "forest",
+   "headline": "Warm-Up Moves for [Stiff Morning Joints]",
+   "sub": "Gentle, slow and pain-free",
+   "icon": "1f305",
+   "note": "5 minutes a day!",
+   "items": [
+    "Ankle circles | 10 each way, seated | 1f9b6",
+    "Shoulder rolls | 10 slow circles back | 1f646",
+    "Seated knee lifts | 10 per leg | 1fa91",
+    "Finger stretches | open and close your hands | 270b",
+    "Neck tilts | hold 10 seconds each side | 1f9d1",
+    "March in place | hold a counter for support | 1f6b6"
+   ],
+   "footer": "Move gently. [Loosen up.]",
+   "sticker": "Save this pin!",
+   "source": "Arthritis Foundation",
+   "title": "6 Gentle Warm-Up Moves for Stiff Morning Joints",
+   "desc": "Stiff joints in the morning? Try ankle circles, shoulder rolls, seated knee lifts, finger stretches, neck tilts and marching in place. Gentle moves for adults over 40. Stop if anything hurts. Joint relief guide at the link.",
+   "alt": "Infographic of 6 gentle warm-up moves for stiff morning joints",
+   "date": "2026-12-23",
+   "time": "07:05"
+  },
+  {
+   "id": "sleep-nightcap-myth-v1",
+   "board": "sleep",
+   "ebook": "profile",
+   "template": "myth",
+   "type": "image",
+   "theme": "navy",
+   "kicker": "Sleep myth",
+   "headline": "Does a Nightcap Help You Sleep?",
+   "myth": "A drink before bed helps you sleep better.",
+   "fact": "Alcohol may help you fall asleep, but it breaks up sleep later in the night and leaves you less rested.",
+   "source": "Sleep Foundation, NIH",
+   "title": "Does a Nightcap Help You Sleep? (Sleep Myth vs Fact)",
+   "desc": "A holiday nightcap may make you drowsy, but alcohol breaks up deep sleep later in the night. For better rest, skip the drink close to bedtime. Better sleep tips for adults over 40. Free health guides at the link.",
+   "alt": "Myth vs fact pin about alcohol and sleep",
+   "date": "2026-12-23",
+   "time": "08:20"
+  }
+ ]
+}

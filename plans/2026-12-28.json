@@ -1,0 +1,88 @@
+{
+ "batch": "2026-12-28",
+ "pins": [
+  {
+   "id": "heart-bp-reel-v1",
+   "board": "habits",
+   "kicker": "Heart health",
+   "headline": "Want Healthier Blood Pressure?",
+   "sub": "5 small changes that can help",
+   "items": [
+    "Eat less salt | check food labels",
+    "Move most days | 30 minutes of walking",
+    "Eat more fruits and vegetables | the DASH way",
+    "Limit alcohol | less is better",
+    "Check it at home | and share it with your doctor"
+   ],
+   "icons": [
+    "2764",
+    "1f9c2",
+    "1f6b6",
+    "1f966",
+    "1f377",
+    "1fa7a"
+   ],
+   "source": "CDC, American Heart Association",
+   "title": "Want Healthier Blood Pressure? 5 Small Changes That Can Help",
+   "desc": "Small changes can help lower blood pressure: eat less salt, move most days, eat more fruits and vegetables, limit alcohol and check it at home. Never stop a medicine without your doctor. Free health guides at the link.",
+   "alt": "Video pin with 5 small changes for healthier blood pressure",
+   "ebook": "profile",
+   "template": "tips",
+   "type": "video",
+   "date": "2026-12-28",
+   "time": "06:05"
+  },
+  {
+   "id": "bones-strong-foods-grid-v1",
+   "board": "habits",
+   "ebook": "steadyandstrong",
+   "template": "grid",
+   "type": "image",
+   "gtheme": "forest",
+   "headline": "Foods for [Strong Bones] After 60",
+   "sub": "Easy adds for calcium and vitamin D",
+   "icon": "1f9b4",
+   "note": "Every meal counts!",
+   "items": [
+    "Yogurt | one of the richest calcium foods | 1f95b",
+    "Milk or fortified soy milk | calcium plus vitamin D | 1f95b",
+    "Canned sardines | eat the soft bones | 1f41f",
+    "Canned salmon | calcium and vitamin D | 1f96b",
+    "Leafy greens | collards and turnip greens | 1f96c",
+    "Fortified orange juice | check the label | 1f34a"
+   ],
+   "footer": "Feed your bones. [Every day.]",
+   "sticker": "Save this pin!",
+   "source": "NIH Office of Dietary Supplements",
+   "title": "6 Foods for Strong Bones After 60 (Calcium & Vitamin D)",
+   "desc": "Protect your bones after 60 with calcium and vitamin D foods: yogurt, milk or fortified soy milk, canned sardines and salmon, leafy greens and fortified orange juice. Bone health and fall prevention guide at the link.",
+   "alt": "Infographic of 6 foods for strong bones after 60",
+   "date": "2026-12-28",
+   "time": "07:05"
+  },
+  {
+   "id": "habits-newyear-checks-tips-v1",
+   "board": "habits",
+   "ebook": "profile",
+   "template": "tips",
+   "type": "image",
+   "theme": "teal",
+   "kicker": "New Year health",
+   "headline": "5 Health Checks for the New Year",
+   "sub": "Start the year knowing your numbers",
+   "items": [
+    "Blood pressure check | many people don't know theirs is high",
+    "Eye exam | yearly after 60, or as advised",
+    "Hearing check | especially if the TV is getting louder",
+    "Medicine review | bring every pill to your doctor",
+    "Bone density test | ask if you're a woman 65+"
+   ],
+   "source": "CDC, USPSTF",
+   "title": "5 Health Checks to Book for the New Year (After 60)",
+   "desc": "Start the new year strong: book a blood pressure check, an eye exam, a hearing check, a medicine review and, for women 65 and older, a bone density test. Ask your doctor what's right for you. Free health guides at the link.",
+   "alt": "Pin listing 5 health checks to book for the new year",
+   "date": "2026-12-28",
+   "time": "08:20"
+  }
+ ]
+}

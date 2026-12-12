@@ -1,0 +1,77 @@
+{
+ "batch": "2026-12-24",
+ "pins": [
+  {
+   "id": "stress-holiday-reel-v1",
+   "board": "stress",
+   "kicker": "Holiday stress",
+   "headline": "Feeling Holiday Stress?",
+   "sub": "5 quick ways to calm down",
+   "items": [
+    "Breathe slowly | in for 4, out for 6",
+    "Step outside | 5 minutes of fresh air",
+    "Lower the bar | good enough is enough",
+    "Say no kindly | protect your energy",
+    "Keep your routine | sleep and meals on time"
+   ],
+   "icons": [
+    "1f384",
+    "1f32c",
+    "1f333",
+    "2705",
+    "1f645",
+    "23f0"
+   ],
+   "source": "American Psychological Association",
+   "title": "Feeling Holiday Stress? 5 Quick Ways to Calm Down",
+   "desc": "Holiday stress building up? Breathe slowly, step outside for fresh air, lower the bar, say no kindly and keep your routine. Simple stress relief for a calmer season. Free guides at the link.",
+   "alt": "Video pin with 5 quick ways to calm holiday stress",
+   "ebook": "profile",
+   "template": "tips",
+   "type": "video",
+   "date": "2026-12-24",
+   "time": "06:05"
+  },
+  {
+   "id": "emotional-holiday-food-tips-v1",
+   "board": "emotional",
+   "ebook": "profile",
+   "template": "tips",
+   "type": "image",
+   "theme": "plum",
+   "kicker": "Holiday eating",
+   "headline": "5 Holiday Eating Tips That Really Work",
+   "sub": "Enjoy your favorites, feel good after",
+   "items": [
+    "Don't skip meals before a party | arriving starving leads to overeating",
+    "Start with protein and vegetables | they fill you up",
+    "Use a smaller plate | it naturally shrinks portions",
+    "Pause before seconds | wait 10 minutes first",
+    "Savor your favorites | slowly, without guilt"
+   ],
+   "source": "Harvard Health Publishing",
+   "title": "5 Ways to Enjoy Holiday Food Without Overeating",
+   "desc": "Enjoy holiday meals without feeling stuffed: don't skip meals before a party, start with protein and vegetables, use a smaller plate, pause before seconds and savor your favorites. Free health guides at the link.",
+   "alt": "Pin listing 5 ways to enjoy holiday food without overeating",
+   "date": "2026-12-24",
+   "time": "07:05"
+  },
+  {
+   "id": "bones-calcium-fact-v1",
+   "board": "habits",
+   "ebook": "steadyandstrong",
+   "template": "fact",
+   "type": "image",
+   "theme": "teal",
+   "kicker": "Bone health fact",
+   "headline": "How Much Calcium Do You Need After 50?",
+   "fact": "Women over 50 and men over 70 need about [1,200 mg] of calcium a day for [strong bones].",
+   "source": "NIH Office of Dietary Supplements",
+   "title": "How Much Calcium Do You Need After 50? (Bone Health Fact)",
+   "desc": "The NIH recommends about 1,200 mg of calcium a day for women over 50 and men over 70. Yogurt, milk, sardines, leafy greens and fortified foods all help. Bone health and fall prevention guide for seniors at the link.",
+   "alt": "Bone health fact pin about calcium needs after 50",
+   "date": "2026-12-24",
+   "time": "08:20"
+  }
+ ]
+}

@@ -121,7 +121,7 @@ def build_script(p):
         for i, it in enumerate(p.get("items", []), 1):
             main, _, small = it.partition("|")
             lines.append(f"{['One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'][i - 1]}. {main.strip()}. {small.strip()}".strip().rstrip(".") + ".")
-        lines.append("Save this pin so you don't forget, and grab my free guide at the link.")
+        lines.append(p.get("vo_close", "Save this pin so you don't forget, and grab my free guide at the link."))
     return lines
 
 DEFAULT_ICONS = {"joint": "1f9b5", "sleep": "1f319", "stress": "1f9d8", "gut": "1f957", "energy": "26a1",

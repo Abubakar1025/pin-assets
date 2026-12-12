@@ -1,0 +1,92 @@
+{
+ "batch": "2026-12-27",
+ "pins": [
+  {
+   "id": "psych-winter-blues-reel-v1",
+   "board": "psychology",
+   "kicker": "Winter blues",
+   "headline": "Feeling Down This Winter?",
+   "sub": "5 habits that can help",
+   "items": [
+    "Get morning daylight | open the curtains early",
+    "Move every day | even a short walk",
+    "Stay connected | call someone today",
+    "Keep a routine | meals and sleep on time",
+    "Talk to a doctor | if it lasts 2 weeks"
+   ],
+   "icons": [
+    "1f324",
+    "2600",
+    "1f6b6",
+    "1f4de",
+    "23f0",
+    "1fa7a"
+   ],
+   "source": "National Institute of Mental Health",
+   "title": "Feeling Down This Winter? 5 Habits That Can Help",
+   "desc": "Shorter days can bring the winter blues. Get morning daylight, move every day, stay connected, keep a routine, and talk to a doctor if low mood lasts more than 2 weeks. Psychology tips. Free guides at the link.",
+   "alt": "Video pin with 5 habits for the winter blues",
+   "ebook": "profile",
+   "template": "tips",
+   "type": "video",
+   "date": "2026-12-27",
+   "time": "06:05"
+  },
+  {
+   "id": "energy-winter-grid-v1",
+   "board": "energy",
+   "ebook": "profile",
+   "template": "grid",
+   "type": "image",
+   "gtheme": "navy",
+   "headline": "Natural Energy Boosters for [Winter Days]",
+   "sub": "Beat the winter slump",
+   "icon": "26a1",
+   "note": "Try one today!",
+   "items": [
+    "Morning daylight | open the curtains early | 2600",
+    "Move your body | a short walk or stretch | 1f6b6",
+    "Protein breakfast | eggs, yogurt or nuts | 1f95a",
+    "Drink water | winter air dries you out | 1f4a7",
+    "Steady sleep | same bedtime every night | 1f319",
+    "Fresh air | step outside for a few minutes | 1f333"
+   ],
+   "footer": "Small habits. [Big energy.]",
+   "sticker": "Save this pin!",
+   "source": "Harvard Health Publishing",
+   "title": "6 Natural Energy Boosters for Winter Days",
+   "desc": "Feeling sluggish this winter? Get morning daylight, move your body, eat a protein breakfast, drink water, keep a steady bedtime and step outside for fresh air. Natural energy tips for adults over 40. Free guides at the link.",
+   "alt": "Infographic of 6 natural energy boosters for winter",
+   "date": "2026-12-27",
+   "time": "07:05"
+  },
+  {
+   "id": "psych-winter-mood-list-v1",
+   "board": "psychology",
+   "ebook": "profile",
+   "template": "list",
+   "type": "image",
+   "ltheme": "purple",
+   "side_icon": "1f324",
+   "headline": "Small Habits That Lift",
+   "pill": "Your Mood in Winter",
+   "items": [
+    "Get outside | in daylight each morning.",
+    "Keep moving | even a short walk counts.",
+    "Call a friend | or family member.",
+    "Keep a routine | for meals and sleep.",
+    "Eat regular meals | with fruit and vegetables.",
+    "Limit alcohol | it can deepen low moods.",
+    "Help someone | small kindnesses lift you too.",
+    "Talk to a doctor | if sadness lasts 2 weeks."
+   ],
+   "footer": "Be gentle [with yourself.]",
+   "note": "Educational only, not medical advice. Sources: National Institute of Mental Health.",
+   "title": "8 Small Habits That Lift Your Mood in Winter",
+   "desc": "Feeling the winter blues? Get morning daylight, keep moving, call a friend, keep a routine and limit alcohol. If sadness lasts more than 2 weeks, talk to a doctor. Psychology tips for adults over 40. Free guides at the link.",
+   "alt": "Numbered list of 8 small habits that lift your mood in winter",
+   "date": "2026-12-27",
+   "time": "08:20"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "batch": "2026-12-25",
+ "pins": [
+  {
+   "id": "falls-icy-sidewalk-reel-v1",
+   "board": "habits",
+   "ebook": "steadyandstrong",
+   "kicker": "Winter safety",
+   "headline": "Walking on Ice This Winter?",
+   "sub": "5 ways to avoid a fall",
+   "items": [
+    "Walk like a penguin | small steps, feet flat",
+    "Wear shoes with grip | good tread, not smooth soles",
+    "Hold the handrail | on every step",
+    "Keep hands free | not in your pockets",
+    "Salt or sand steps | before you walk"
+   ],
+   "icons": [
+    "2744",
+    "1f427",
+    "1f45f",
+    "1f9d3",
+    "270b",
+    "1f9c2"
+   ],
+   "source": "CDC, National Institute on Aging",
+   "title": "Walking on Ice This Winter? 5 Ways to Avoid a Fall",
+   "desc": "Icy sidewalks cause many winter falls. Walk like a penguin with small steps, wear shoes with grip, hold the handrail, keep your hands free and salt your steps. Winter safety for adults over 60. Fall prevention guide at the link.",
+   "alt": "Video pin with 5 ways to avoid falling on ice",
+   "template": "tips",
+   "type": "video",
+   "date": "2026-12-25",
+   "time": "06:05",
+   "vo_close": "Save this pin for icy days, and find my large print fall prevention guide at the link.",
+   "cta_line": "Fall prevention guide at the link"
+  },
+  {
+   "id": "habits-holiday-active-list-v1",
+   "board": "habits",
+   "ebook": "profile",
+   "template": "list",
+   "type": "image",
+   "ltheme": "green",
+   "side_icon": "1f384",
+   "headline": "Simple Ways to Stay",
+   "pill": "Active This Holiday",
+   "items": [
+    "Walk after dinner | for 10 to 15 minutes.",
+    "Take a family walk | to see the lights.",
+    "Dance | to your favorite holiday music.",
+    "Take the stairs | when it's safe.",
+    "Stretch | during TV commercials.",
+    "Play with the grandkids | indoors or out.",
+    "Park farther away | at the store.",
+    "Set a step goal | and track it each day."
+   ],
+   "footer": "Move a little. [Feel a lot better.]",
+   "note": "Educational only, not medical advice. Sources: CDC Physical Activity Guidelines.",
+   "title": "8 Simple Ways to Stay Active This Holiday Season",
+   "desc": "Stay active over the holidays: walk after dinner, take a family walk to see the lights, dance, stretch during commercials and play with the grandkids. Easy movement ideas for adults over 40. Free health guides at the link.",
+   "alt": "Numbered list of 8 simple ways to stay active this holiday",
+   "date": "2026-12-25",
+   "time": "07:05"
+  },
+  {
+   "id": "stress-holiday-grid-v1",
+   "board": "stress",
+   "ebook": "profile",
+   "template": "grid",
+   "type": "image",
+   "gtheme": "plum",
+   "headline": "Your Holiday [Stress Survival Kit]",
+   "sub": "Small steps for a calmer season",
+   "icon": "1f381",
+   "note": "Breathe first!",
+   "items": [
+    "Make a list | write tasks down, do one at a time | 1f4dd",
+    "Set a budget | and stick to it | 1f4b5",
+    "Say no kindly | you can't do it all | 1f645",
+    "Protect your sleep | keep your usual bedtime | 1f634",
+    "Move every day | a short walk helps | 1f6b6",
+    "Slow breathing | breathe out longer than in | 1f32c"
+   ],
+   "footer": "Less pressure. [More joy.]",
+   "sticker": "Save this pin!",
+   "source": "American Psychological Association",
+   "title": "Holiday Stress Survival Kit: 6 Small Steps for a Calmer Season",
+   "desc": "Feeling holiday stress? Make a list, set a budget, say no kindly, protect your sleep, move every day and use slow breathing. Simple stress relief for a calmer season. Free guides at the link.",
+   "alt": "Infographic of a 6-step holiday stress survival kit",
+   "date": "2026-12-25",
+   "time": "08:20"
+  }
+ ]
+}
