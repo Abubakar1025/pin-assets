@@ -89,7 +89,7 @@ def utm(url, p):
     return url + ("&" if "?" in url else "?") + q
 
 def foot(p):
-    cta = p.get("cta") or ("Get the free guide →" if p["ebook"] != "profile" else "Free health guides → link")
+    cta = p.get("cta") or (CFG["ebooks"][p["ebook"]].get("cta") or ("Get the free guide →" if p["ebook"] != "profile" else "Free health guides → link"))
     return f'<div class="foot"><div class="cta">{E(cta)}</div><div class="brand"><b>{E(CFG["brand"])}</b> · {E(CFG["author"])}</div></div>'
 
 def head(p):
