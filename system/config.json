@@ -42,6 +42,22 @@
    "status": "live",
    "price": "$9.99",
    "cta": "Get the 30-day guide \u2192"
+  },
+  "healthypressure": {
+   "title": "Healthy Pressure After 60",
+   "free_url": "https://abubakar1025499.gumroad.com/l/healthypressure",
+   "paid_url": "https://abubakar1025499.gumroad.com/l/healthypressure",
+   "cover": "assets/cover-healthypressure.jpg",
+   "status": "live",
+   "price": "$9.99",
+   "cta": "Get the 30-day guide \u2192"
+  },
+  "healthypressurefree": {
+   "title": "Healthy Pressure After 60 (free sample)",
+   "free_url": "https://abubakar1025499.gumroad.com/l/healthypressure-free",
+   "cover": "assets/cover-healthypressure.jpg",
+   "status": "live",
+   "cta": "Read the free sample \u2192"
   }
  },
  "boards": {
