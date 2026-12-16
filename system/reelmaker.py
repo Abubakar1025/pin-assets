@@ -270,7 +270,7 @@ def render(p, batch):
     cta1 = text_layer([p.get("end_title", "Save this pin")], F("serif", 110), SAGE_D)
     cta2 = text_layer(wrap(dummy, p.get("cta_line", "Free guide at the link"), F("Black", 64), 900), F("Black", 64), (255, 255, 255))
     em_big = [emoji(c, 330) for c in icons]
-    pin_em = emoji("1f4cc", 150)
+    pin_em = emoji(p.get("end_icon", "1f4cc"), 150)
     # ---- frames ----
     out = os.path.join(ROOT, "pins", batch, p["id"] + ".mp4")
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),

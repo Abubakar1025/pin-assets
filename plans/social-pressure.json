@@ -1,0 +1,480 @@
+{
+ "batch": "social-pressure",
+ "pins": [
+  {
+   "id": "fb-reel-bp-mistakes",
+   "board": "habits",
+   "ebook": "healthypressurefree",
+   "template": "tips",
+   "type": "video",
+   "voice": "af_heart",
+   "style": {
+    "theme": "sage",
+    "caption": "box",
+    "entry": "slide"
+   },
+   "kicker": "Over 60? Watch this",
+   "headline": "5 Mistakes That Fake a High BP Reading",
+   "items": [
+    "Talking | stay silent while it measures",
+    "Arm hanging down | rest it on a table, heart level",
+    "Cuff over a sleeve | put it on bare skin",
+    "Crossed legs | feet flat on the floor",
+    "No rest first | sit quietly for 5 minutes"
+   ],
+   "icons": [
+    "1fa7a",
+    "1f5e3",
+    "1f4aa",
+    "1f455",
+    "1f9b5",
+    "23f3"
+   ],
+   "vo": [
+    "If you check your blood pressure at home, these five mistakes can push your reading up by several points.",
+    "One. Talking. Stay silent while the cuff measures.",
+    "Two. A hanging arm. Rest it on a table at heart level.",
+    "Three. A cuff over your sleeve. Always use bare skin.",
+    "Four. Crossed legs. Keep both feet flat on the floor.",
+    "Five. No rest. Sit quietly for five minutes first.",
+    "This is just one part of a simple thirty day plan. I put the whole plan in a free large print guide. The link is in the comments, or in my profile."
+   ],
+   "end_title": "Save & share",
+   "cta_line": "Free guide: link in comments or profile",
+   "end_icon": "2764",
+   "date": "2026-12-16",
+   "time": "00:00",
+   "title": "5 Mistakes That Fake a High BP Reading",
+   "desc": "Simple heart-health tips for adults over 60. Free large-print guide at the link.",
+   "alt": "5 Mistakes That Fake a High BP Reading"
+  },
+  {
+   "id": "fb-reel-hidden-salt",
+   "board": "habits",
+   "ebook": "healthypressurefree",
+   "template": "tips",
+   "type": "video",
+   "voice": "am_michael",
+   "style": {
+    "theme": "peach",
+    "caption": "color",
+    "entry": "drop"
+   },
+   "kicker": "Not the salt shaker",
+   "headline": "Where Your Salt Really Hides",
+   "sub": "Over 70% comes from these foods",
+   "items": [
+    "Bread and rolls | eaten so often it adds up",
+    "Deli meats | ham, turkey, salami, bacon",
+    "Canned soup | often a lot in one can",
+    "Pizza | one of the top sources",
+    "Sauces | soy, ketchup, dressings"
+   ],
+   "icons": [
+    "1f9c2",
+    "1f35e",
+    "1f953",
+    "1f963",
+    "1f355",
+    "1f96b"
+   ],
+   "vo": [
+    "Think the salt shaker is the problem? Most of the salt we eat is already in the food before we even pick up a fork.",
+    "Bread and rolls. We eat them so often, it adds up fast.",
+    "Deli meats, like ham, turkey and bacon.",
+    "Canned soup. One can can hold a lot of your daily limit.",
+    "Pizza, one of the top sources of all.",
+    "And sauces, like soy sauce, ketchup and dressings.",
+    "This is just one part of a simple thirty day plan. I put the whole plan in a free large print guide. The link is in the comments, or in my profile."
+   ],
+   "end_title": "Save & share",
+   "cta_line": "Free guide: link in comments or profile",
+   "end_icon": "2764",
+   "date": "2026-12-16",
+   "time": "00:00",
+   "title": "Where Your Salt Really Hides",
+   "desc": "Simple heart-health tips for adults over 60. Free large-print guide at the link.",
+   "alt": "Where Your Salt Really Hides"
+  },
+  {
+   "id": "fb-reel-silent-myth",
+   "board": "habits",
+   "ebook": "healthypressurefree",
+   "template": "signs",
+   "type": "video",
+   "voice": "af_bella",
+   "style": {
+    "theme": "night",
+    "caption": "box",
+    "entry": "zoom"
+   },
+   "kicker": "Myth vs fact",
+   "headline": "Would You Feel It If Your Pressure Was High?",
+   "sub": "Most people get this wrong",
+   "items": [
+    "Myth | high blood pressure causes headaches",
+    "Fact | it usually has no symptoms at all",
+    "Fact | nearly half of U.S. adults have it",
+    "Fact | many don't even know",
+    "The fix | measure it, and know your numbers"
+   ],
+   "icons": [
+    "2753",
+    "274c",
+    "2705",
+    "1f465",
+    "1f914",
+    "1fa7a"
+   ],
+   "vo": [
+    "Would you feel it if your blood pressure was too high? Most people think yes.",
+    "The myth. High blood pressure always gives you headaches.",
+    "The truth. It usually has no symptoms at all.",
+    "Nearly half of adults in the U.S. have high blood pressure.",
+    "And many of them don't even know it.",
+    "The only way to know is to measure it.",
+    "This is just one part of a simple thirty day plan. I put the whole plan in a free large print guide. The link is in the comments, or in my profile."
+   ],
+   "end_title": "Save & share",
+   "cta_line": "Free guide: link in comments or profile",
+   "end_icon": "2764",
+   "date": "2026-12-16",
+   "time": "00:00",
+   "title": "Would You Feel It If Your Pressure Was High?",
+   "desc": "Simple heart-health tips for adults over 60. Free large-print guide at the link.",
+   "alt": "Would You Feel It If Your Pressure Was High?"
+  },
+  {
+   "id": "fb-reel-calm-breath",
+   "board": "stress",
+   "ebook": "healthypressurefree",
+   "template": "tips",
+   "type": "video",
+   "voice": "af_heart",
+   "speed": 0.92,
+   "style": {
+    "theme": "mint",
+    "caption": "color",
+    "entry": "slide"
+   },
+   "kicker": "Do this with me",
+   "headline": "The 4-6 Calming Breath",
+   "sub": "Five minutes a day",
+   "items": [
+    "Sit comfortably | back supported, feet flat",
+    "Hand on your belly | feel it rise and fall",
+    "Breathe in for 4 | slowly, through your nose",
+    "Breathe out for 6 | gently, through your mouth",
+    "Repeat | for five minutes, once or twice a day"
+   ],
+   "icons": [
+    "1f9d8",
+    "1fa91",
+    "1f932",
+    "1f443",
+    "1f32c",
+    "1f501"
+   ],
+   "vo": [
+    "Feeling tense? Try this simple calming breath with me right now.",
+    "Sit comfortably, with your back supported and your feet flat.",
+    "Place one hand on your belly.",
+    "Breathe in slowly through your nose, for a count of four.",
+    "Now breathe out gently through your mouth, for a count of six.",
+    "Repeat this for five minutes, once or twice a day.",
+    "This is just one part of a simple thirty day plan. I put the whole plan in a free large print guide. The link is in the comments, or in my profile."
+   ],
+   "end_title": "Save & share",
+   "cta_line": "Free guide: link in comments or profile",
+   "end_icon": "2764",
+   "date": "2026-12-16",
+   "time": "00:00",
+   "title": "The 4-6 Calming Breath",
+   "desc": "Simple heart-health tips for adults over 60. Free large-print guide at the link.",
+   "alt": "The 4-6 Calming Breath"
+  },
+  {
+   "id": "fb-reel-be-fast",
+   "board": "habits",
+   "ebook": "healthypressurefree",
+   "template": "signs",
+   "type": "video",
+   "voice": "am_michael",
+   "style": {
+    "theme": "peach",
+    "caption": "box",
+    "entry": "zoom"
+   },
+   "kicker": "Share with family",
+   "headline": "Stroke Signs: Think BE FAST",
+   "sub": "Every minute counts",
+   "items": [
+    "Balance | sudden loss of balance",
+    "Eyes | sudden trouble seeing",
+    "Face | one side droops",
+    "Arms | one arm drifts down",
+    "Speech | slurred or confused",
+    "Time | call 911 right away"
+   ],
+   "icons": [
+    "1f6a8",
+    "2696",
+    "1f441",
+    "1f642",
+    "1f4aa",
+    "1f5e3",
+    "23f0"
+   ],
+   "vo": [
+    "High blood pressure is the leading risk factor for stroke. Learn these signs. They could save someone you love.",
+    "B. Balance. Sudden loss of balance.",
+    "E. Eyes. Sudden trouble seeing.",
+    "F. Face. One side droops.",
+    "A. Arms. One arm drifts down.",
+    "S. Speech. Slurred or confused.",
+    "T. Time. Call nine one one right away.",
+    "Share this with your family. And if you want a simple plan to protect your heart, my free large print guide is linked in the comments, or in my profile."
+   ],
+   "end_title": "Share this",
+   "cta_line": "Free guide: link in comments or profile",
+   "end_icon": "2764",
+   "date": "2026-12-16",
+   "time": "00:00",
+   "title": "Stroke Signs: Think BE FAST",
+   "desc": "Simple heart-health tips for adults over 60. Free large-print guide at the link.",
+   "alt": "Stroke Signs: Think BE FAST"
+  },
+  {
+   "id": "fb-reel-dash-day",
+   "board": "habits",
+   "ebook": "healthypressurefree",
+   "template": "tips",
+   "type": "video",
+   "voice": "af_bella",
+   "style": {
+    "theme": "sage",
+    "caption": "color",
+    "entry": "drop"
+   },
+   "kicker": "Eat to lower pressure",
+   "headline": "One Day of Eating for Healthy Blood Pressure",
+   "sub": "The DASH way, made simple",
+   "items": [
+    "Breakfast | oatmeal, berries and walnuts",
+    "Lunch | bean salad with olive oil",
+    "Snack | banana and plain yogurt",
+    "Dinner | salmon, brown rice, green beans",
+    "Drink | water with lemon, not soda"
+   ],
+   "icons": [
+    "1f957",
+    "1f963",
+    "1f957",
+    "1f34c",
+    "1f41f",
+    "1f34b"
+   ],
+   "vo": [
+    "Want to see what a day of eating for healthy blood pressure looks like? It's simpler than you think.",
+    "Breakfast. Oatmeal with berries and walnuts.",
+    "Lunch. A bean salad with olive oil.",
+    "Snack. A banana and plain yogurt.",
+    "Dinner. Salmon, brown rice and green beans.",
+    "And to drink, water with lemon instead of soda.",
+    "This is just one part of a simple thirty day plan. I put the whole plan in a free large print guide. The link is in the comments, or in my profile."
+   ],
+   "end_title": "Save & share",
+   "cta_line": "Free guide: link in comments or profile",
+   "end_icon": "2764",
+   "date": "2026-12-16",
+   "time": "00:00",
+   "title": "One Day of Eating for Healthy Blood Pressure",
+   "desc": "Simple heart-health tips for adults over 60. Free large-print guide at the link.",
+   "alt": "One Day of Eating for Healthy Blood Pressure"
+  },
+  {
+   "id": "pin-reel-hidden-salt",
+   "board": "habits",
+   "ebook": "healthypressure",
+   "template": "tips",
+   "type": "video",
+   "voice": "am_michael",
+   "style": {
+    "theme": "mint",
+    "caption": "box",
+    "entry": "slide"
+   },
+   "kicker": "Not the salt shaker",
+   "headline": "Where Your Salt Really Hides",
+   "sub": "Over 70% comes from these foods",
+   "items": [
+    "Bread and rolls | eaten so often it adds up",
+    "Deli meats | ham, turkey, salami, bacon",
+    "Canned soup | often a lot in one can",
+    "Pizza | one of the top sources",
+    "Sauces | soy, ketchup, dressings"
+   ],
+   "icons": [
+    "1f9c2",
+    "1f35e",
+    "1f953",
+    "1f963",
+    "1f355",
+    "1f96b"
+   ],
+   "vo": [
+    "Think the salt shaker is the problem? Most of the salt we eat is already in the food before we even pick up a fork.",
+    "Bread and rolls. We eat them so often, it adds up fast.",
+    "Deli meats, like ham, turkey and bacon.",
+    "Canned soup. One can can hold a lot of your daily limit.",
+    "Pizza, one of the top sources of all.",
+    "And sauces, like soy sauce, ketchup and dressings.",
+    "This is just one part of a simple thirty day plan. Get the full large print guide at the link."
+   ],
+   "end_title": "Save & share",
+   "cta_line": "Get the 30-day guide at the link",
+   "end_icon": "1f4cc",
+   "date": "2026-12-16",
+   "time": "00:00",
+   "title": "Where Your Salt Really Hides (Lower Blood Pressure After 60)",
+   "desc": "Most salt doesn't come from the shaker. Over 70% comes from packaged and restaurant food like bread, deli meats, canned soup, pizza and sauces. Simple ways to lower blood pressure after 60. Full 30-day large-print guide at the link.",
+   "alt": "Video pin showing where salt hides in everyday foods"
+  },
+  {
+   "id": "fb-img-bp-habits-grid",
+   "board": "habits",
+   "ebook": "healthypressurefree",
+   "template": "grid",
+   "type": "image",
+   "gtheme": "forest",
+   "cta": "Free guide: link in comments",
+   "headline": "6 Daily Habits for Healthy [Blood Pressure]",
+   "sub": "Simple, everyday, after 60",
+   "icon": "2764",
+   "note": "Save this!",
+   "items": [
+    "Walk 30 minutes | 5 days a week | 1f6b6",
+    "Eat more veggies | half your plate | 1f957",
+    "Cut hidden salt | read labels | 1f9c2",
+    "Sleep 7 to 9 hours | same time nightly | 1f634",
+    "Breathe slowly | 5 minutes a day | 1f9d8",
+    "Check your BP | at home, the right way | 1fa7a"
+   ],
+   "footer": "Small habits. [Big difference.]",
+   "date": "2026-12-16",
+   "time": "00:00",
+   "title": "6 Daily Habits for Healthy Blood Pressure",
+   "desc": "Simple heart-health tips for adults over 60. Free large-print guide at the link.",
+   "alt": "6 Daily Habits for Healthy Blood Pressure"
+  },
+  {
+   "id": "fb-img-salt-swaps-list",
+   "board": "habits",
+   "ebook": "healthypressurefree",
+   "template": "list",
+   "type": "image",
+   "ltheme": "navy",
+   "side_icon": "1f9c2",
+   "cta": "Free guide: link in comments",
+   "headline": "Easy Low-Salt Swaps for",
+   "pill": "Healthier Blood Pressure",
+   "items": [
+    "Deli ham | swap for home-roasted chicken.",
+    "Canned soup | swap for homemade soup.",
+    "Salty chips | swap for unsalted nuts.",
+    "Table salt | swap for herbs and lemon.",
+    "Frozen dinners | swap for simple home meals."
+   ],
+   "footer": "Taste buds adjust [in weeks.]",
+   "note": "Educational only, not medical advice. Sources: AHA, CDC.",
+   "date": "2026-12-16",
+   "time": "00:00",
+   "title": "Easy Low-Salt Swaps for",
+   "desc": "Simple heart-health tips for adults over 60. Free large-print guide at the link.",
+   "alt": "Easy Low-Salt Swaps for"
+  },
+  {
+   "id": "fb-img-half-adults-fact",
+   "board": "habits",
+   "ebook": "healthypressurefree",
+   "template": "fact",
+   "type": "image",
+   "cta": "Free guide: link in comments",
+   "kicker": "Did you know?",
+   "headline": "The Silent Health Risk After 60",
+   "fact": "[Nearly half] of U.S. adults have high blood pressure, and it usually has [no symptoms at all].",
+   "source": "CDC, American Heart Association",
+   "date": "2026-12-16",
+   "time": "00:00",
+   "title": "The Silent Health Risk After 60",
+   "desc": "Simple heart-health tips for adults over 60. Free large-print guide at the link.",
+   "alt": "The Silent Health Risk After 60"
+  },
+  {
+   "id": "fb-img-stop-meds-myth",
+   "board": "habits",
+   "ebook": "healthypressurefree",
+   "template": "myth",
+   "type": "image",
+   "theme": "navy",
+   "cta": "Free guide: link in comments",
+   "kicker": "Myth vs fact",
+   "headline": "Normal Numbers? Keep Your Pills",
+   "myth": "If my blood pressure is normal now, I can stop my medicine.",
+   "fact": "Normal readings usually mean the medicine is working. Never stop or change it without your doctor.",
+   "source": "American Heart Association",
+   "date": "2026-12-16",
+   "time": "00:00",
+   "title": "Normal Numbers? Keep Your Pills",
+   "desc": "Simple heart-health tips for adults over 60. Free large-print guide at the link.",
+   "alt": "Normal Numbers? Keep Your Pills"
+  },
+  {
+   "id": "fb-img-heart-attack-signs",
+   "board": "habits",
+   "ebook": "healthypressurefree",
+   "template": "signs",
+   "type": "image",
+   "theme": "teal",
+   "cta": "Free guide: link in comments",
+   "kicker": "Save this",
+   "headline": "Heart Attack Warning Signs",
+   "items": [
+    "Chest pressure | or squeezing that won't go away",
+    "Pain in arm, back, neck or jaw",
+    "Shortness of breath | with or without chest pain",
+    "Cold sweat, nausea | or lightheadedness",
+    "Unusual tiredness | more common in women"
+   ],
+   "source": "American Heart Association",
+   "date": "2026-12-16",
+   "time": "00:00",
+   "title": "Heart Attack Warning Signs",
+   "desc": "Simple heart-health tips for adults over 60. Free large-print guide at the link.",
+   "alt": "Heart Attack Warning Signs"
+  },
+  {
+   "id": "fb-img-sleep-bp-tips",
+   "board": "habits",
+   "ebook": "healthypressurefree",
+   "template": "tips",
+   "type": "image",
+   "theme": "sage",
+   "cta": "Free guide: link in comments",
+   "kicker": "Rest and your heart",
+   "headline": "Sleep Better, Lower Pressure",
+   "items": [
+    "Aim for 7 to 9 hours | every night",
+    "Same bedtime daily | even on weekends",
+    "No caffeine after noon | it lingers for hours",
+    "Loud snoring? | ask your doctor about sleep apnea"
+   ],
+   "source": "American Heart Association",
+   "date": "2026-12-16",
+   "time": "00:00",
+   "title": "Sleep Better, Lower Pressure",
+   "desc": "Simple heart-health tips for adults over 60. Free large-print guide at the link.",
+   "alt": "Sleep Better, Lower Pressure"
+  }
+ ]
+}

@@ -205,7 +205,7 @@ def main():
             outs = [(out, 1000, 1500, 1.5)]
             if "--fb" in sys.argv:
                 os.makedirs(os.path.join(odir, "facebook"), exist_ok=True)
-                fb = (1080, 1080) if p["template"] == "grid" else (1080, 1512)
+                fb = (1080, 1080) if p["template"] == "grid" else (1080, 1350)
                 outs.append((os.path.join(odir, "facebook", p["id"] + ".jpg"), fb[0], fb[1], 1.5))
             mk.make(p, outs)
             continue
